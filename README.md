@@ -4,6 +4,16 @@
 
 Focused on clean architecture, scalable systems, and automation.
 
+## Open Source Contributions
+
+<!-- OSS-PRS:START -->
+**1 merged PR** across **1 repository**
+
+| Repository | Pull Request | Commit | Merged |
+| :--- | :--- | :--- | :--- |
+| [`neo-project/neo`](https://github.com/neo-project/neo) | [Fix signed PUSHINT8/PUSHINT16 decoding and early key-count bound in… (#4867)](https://github.com/neo-project/neo/pull/4867) | [`158f4c3`](https://github.com/neo-project/neo/commit/158f4c36725bc9d84cbca4d2b7f8c8869ff129b0) | 2026-12-03 |
+<!-- OSS-PRS:END -->
+
 ## Education
 
 **B.Sc. in Information Systems** - University of Science, VNUHCM
