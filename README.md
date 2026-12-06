@@ -7,10 +7,11 @@ Focused on clean architecture, scalable systems, and automation.
 ## Open Source Contributions
 
 <!-- OSS-PRS:START -->
-**1 merged PR** across **1 repository**
+**2 merged PRs** across **2 repositories**
 
 | Repository | Pull Request | Commit | Merged |
 | :--- | :--- | :--- | :--- |
+| [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(analyzer): parenthesize BigInteger explicit conversion in highe… (#2406)](https://github.com/neo-project/neo-devpack-dotnet/pull/2406) | [`3e470d8`](https://github.com/neo-project/neo-devpack-dotnet/commit/3e470d8f82d618987d6d86250d238eb1a6a233e8) | 2026-12-05 |
 | [`neo-project/neo`](https://github.com/neo-project/neo) | [Fix signed PUSHINT8/PUSHINT16 decoding and early key-count bound in… (#4867)](https://github.com/neo-project/neo/pull/4867) | [`158f4c3`](https://github.com/neo-project/neo/commit/158f4c36725bc9d84cbca4d2b7f8c8869ff129b0) | 2026-12-03 |
 <!-- OSS-PRS:END -->
 
