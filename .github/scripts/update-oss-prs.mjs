@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const GITHUB_API_URL = 'https://api.github.com/graphql';
 const REPOS_START_MARKER = '<!-- OSS-REPOS:START -->';
@@ -6,21 +8,47 @@ const REPOS_END_MARKER = '<!-- OSS-REPOS:END -->';
 const PRS_START_MARKER = '<!-- OSS-PRS:START -->';
 const PRS_END_MARKER = '<!-- OSS-PRS:END -->';
 
-const token = process.env.GITHUB_TOKEN;
-const username = process.env.GITHUB_USERNAME || 'nphungthinh2601';
-const maxPrs = Math.max(1, Number.parseInt(process.env.MAX_PRS || '10', 10) || 10);
-const rawMaxRepos = Number.parseInt(process.env.MAX_REPOS || '0', 10);
-const maxRepos = Number.isNaN(rawMaxRepos) || rawMaxRepos <= 0 ? 0 : rawMaxRepos; // 0 = show all
-const rawMinStars = Number.parseInt(process.env.MIN_STARS ?? '11', 10);
-const minStars = Number.isNaN(rawMinStars) ? 11 : Math.max(0, rawMinStars); // > 10 stars
-const rawMergedSince = (process.env.MERGED_SINCE ?? '2026-01-01').trim();
-const mergedSince = parseMergedSince(rawMergedSince);
-const excludedOwners = (process.env.EXCLUDED_OWNERS ?? 'trinhxuanvy')
-  .split(',')
-  .map((owner) => owner.trim().toLowerCase())
-  .filter(Boolean);
-const readmePath = process.env.README_PATH || 'README.md';
 const numberFormatter = new Intl.NumberFormat('en-US');
+
+function parsePositiveInt(rawValue, fallback) {
+  const parsed = Number.parseInt(rawValue ?? '', 10);
+  return Number.isNaN(parsed) || parsed < 1 ? fallback : parsed;
+}
+
+function parseNonNegativeInt(rawValue, fallback) {
+  const parsed = Number.parseInt(rawValue ?? '', 10);
+  return Number.isNaN(parsed) || parsed < 0 ? fallback : parsed;
+}
+
+function loadConfig(env = process.env) {
+  const maxPrs = parsePositiveInt(env.MAX_PRS, 10);
+  const prPageSize = parsePositiveInt(env.PR_PAGE_SIZE, maxPrs);
+  const readmeMaxPrs = parseNonNegativeInt(env.README_MAX_PRS, 100);
+  const maxRepos = parsePositiveInt(env.MAX_REPOS, 10);
+  const repoPageSize = parsePositiveInt(env.REPO_PAGE_SIZE, maxRepos);
+  const readmeMaxRepos = parseNonNegativeInt(env.README_MAX_REPOS, 100);
+  const minStars = parseNonNegativeInt(env.MIN_STARS, 11); // > 10 stars
+  const rawMergedSince = (env.MERGED_SINCE ?? '2026-01-01').trim();
+
+  return {
+    token: env.GITHUB_TOKEN || '',
+    username: env.GITHUB_USERNAME || 'nphungthinh2601',
+    maxPrs,
+    prPageSize,
+    readmeMaxPrs,
+    maxRepos,
+    repoPageSize,
+    readmeMaxRepos,
+    minStars,
+    mergedSince: parseMergedSince(rawMergedSince),
+    excludedOwners: (env.EXCLUDED_OWNERS ?? 'trinhxuanvy')
+      .split(',')
+      .map((owner) => owner.trim().toLowerCase())
+      .filter(Boolean),
+    readmePath: env.README_PATH || 'README.md',
+    contributionsPath: env.CONTRIBUTIONS_PATH || 'CONTRIBUTIONS.md',
+  };
+}
 
 function parseMergedSince(value) {
   if (!value) {
@@ -37,11 +65,6 @@ function parseMergedSince(value) {
     iso,
     date: /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : iso.slice(0, 10),
   };
-}
-
-if (!token) {
-  console.error('Error: GITHUB_TOKEN environment variable is required.');
-  process.exit(1);
 }
 
 const USER_ID_QUERY = `
@@ -90,13 +113,13 @@ const QUERY = `
   }
 `;
 
-async function graphql(query, variables) {
+async function graphql(query, variables, config) {
   const response = await fetch(GITHUB_API_URL, {
     method: 'POST',
     headers: {
-      Authorization: `Bearer ${token}`,
+      Authorization: `Bearer ${config.token}`,
       'Content-Type': 'application/json',
-      'User-Agent': `${username}-profile-readme-updater`,
+      'User-Agent': `${config.username}-profile-readme-updater`,
     },
     body: JSON.stringify({ query, variables }),
   });
@@ -117,12 +140,12 @@ async function graphql(query, variables) {
   return payload.data;
 }
 
-async function fetchUserId(login) {
-  const data = await graphql(USER_ID_QUERY, { login });
+async function fetchUserId(login, config) {
+  const data = await graphql(USER_ID_QUERY, { login }, config);
   return data?.user?.id ?? null;
 }
 
-async function fetchRepoCommitCounts(repos, userId) {
+async function fetchRepoCommitCounts(repos, userId, config) {
   const commitCounts = new Map();
   if (!userId || repos.length === 0) {
     return commitCounts;
@@ -133,11 +156,11 @@ async function fetchRepoCommitCounts(repos, userId) {
     const chunk = repos.slice(i, i + chunkSize);
     const variableDefs = ['$userId: ID!'];
     const variables = { userId };
-    if (mergedSince) {
+    if (config.mergedSince) {
       variableDefs.push('$since: GitTimestamp!');
-      variables.since = mergedSince.iso;
+      variables.since = config.mergedSince.iso;
     }
-    const historyArgs = mergedSince
+    const historyArgs = config.mergedSince
       ? 'author: { id: $userId }, since: $since'
       : 'author: { id: $userId }';
     const fields = [];
@@ -165,7 +188,7 @@ async function fetchRepoCommitCounts(repos, userId) {
     });
 
     const query = `query (${variableDefs.join(', ')}) { ${fields.join('\n')} }`;
-    const data = await graphql(query, variables);
+    const data = await graphql(query, variables, config);
 
     chunk.forEach((repo, index) => {
       const count = data?.[`r${index}`]?.defaultBranchRef?.target?.history?.totalCount;
@@ -178,10 +201,11 @@ async function fetchRepoCommitCounts(repos, userId) {
   return commitCounts;
 }
 
-async function fetchMergedOssPrs(user) {
-  const excludedOwnerSet = new Set([user.toLowerCase(), ...excludedOwners]);
+async function fetchMergedOssPrs(config) {
+  const user = config.username;
+  const excludedOwnerSet = new Set([user.toLowerCase(), ...config.excludedOwners]);
   const ownerExclusions = [...excludedOwnerSet].map((owner) => `-user:${owner}`).join(' ');
-  const mergedFilter = mergedSince ? `merged:>=${mergedSince.date}` : '';
+  const mergedFilter = config.mergedSince ? `merged:>=${config.mergedSince.date}` : '';
   const searchQuery = [
     'is:pr',
     'is:merged',
@@ -201,7 +225,7 @@ async function fetchMergedOssPrs(user) {
   const maxPages = 10; // GitHub Search API caps results at 1,000 items
 
   while (pages < maxPages) {
-    const data = await graphql(QUERY, { searchQuery, cursor });
+    const data = await graphql(QUERY, { searchQuery, cursor }, config);
     const search = data?.search;
     if (!search) {
       throw new Error('GitHub GraphQL search response was empty.');
@@ -217,10 +241,10 @@ async function fetchMergedOssPrs(user) {
       if (excludedOwnerSet.has(owner)) {
         continue;
       }
-      if ((node.repository.stargazerCount ?? 0) < minStars) {
+      if ((node.repository.stargazerCount ?? 0) < config.minStars) {
         continue;
       }
-      if (mergedSince && Date.parse(node.mergedAt) < mergedSince.ms) {
+      if (config.mergedSince && Date.parse(node.mergedAt) < config.mergedSince.ms) {
         continue;
       }
       byUrl.set(node.url, node);
@@ -255,8 +279,8 @@ async function fetchMergedOssPrs(user) {
   }
 
   const repoList = [...repoMap.values()];
-  const userId = await fetchUserId(user);
-  const commitCounts = await fetchRepoCommitCounts(repoList, userId);
+  const userId = await fetchUserId(user, config);
+  const commitCounts = await fetchRepoCommitCounts(repoList, userId, config);
 
   const repos = repoList
     .map((repo) => {
@@ -308,33 +332,33 @@ function formatCommitCell(pr) {
   return `[\`${commit.abbreviatedOid}\`](${commit.commitUrl})`;
 }
 
-function buildReposSection({ repos, truncated }) {
-  if (repos.length === 0) {
-    return '_No merged open-source repositories found yet._';
-  }
+function formatCount(value, truncated) {
+  const formatted = numberFormatter.format(value);
+  return truncated ? `${formatted}+` : formatted;
+}
 
-  const displayedRepos = maxRepos > 0 ? repos.slice(0, maxRepos) : repos;
-  const totalCommits = repos.reduce((sum, repo) => sum + repo.commitCount, 0);
-  const repoLabel = repos.length === 1 ? 'repository' : 'repositories';
-  const commitLabel = totalCommits === 1 ? 'commit' : 'commits';
-  const repoCountText = truncated ? `${repos.length}+` : `${repos.length}`;
-  const commitCountText = truncated ? `${totalCommits}+` : `${totalCommits}`;
-  const suffix =
-    repos.length > displayedRepos.length ? ` *(showing top ${displayedRepos.length} by stars)*` : '';
-  const encodedUser = encodeURIComponent(username);
+function toPosixRelative(fromFile, toFile) {
+  const rel = path.relative(path.dirname(path.resolve(fromFile)), path.resolve(toFile));
+  return rel.split(path.sep).join('/');
+}
+
+function renderReposTable(repos, config) {
+  const encodedUser = encodeURIComponent(config.username);
+  const sinceQueryParam = config.mergedSince
+    ? `&since=${encodeURIComponent(config.mergedSince.date)}`
+    : '';
+  const sincePullsQualifier = config.mergedSince
+    ? `+merged%3A%3E%3D${encodeURIComponent(config.mergedSince.date)}`
+    : '';
 
   const lines = [
-    `**${repoCountText} ${repoLabel}** · **${commitCountText} ${commitLabel}**${suffix}`,
-    '',
     '| Repository | Stars | Commits |',
     '| :--- | ---: | ---: |',
   ];
 
-  for (const repo of displayedRepos) {
+  for (const repo of repos) {
     const repoCell = `[\`${repo.nameWithOwner}\`](${repo.url})`;
     const starsCell = numberFormatter.format(repo.stargazerCount);
-    const sinceQueryParam = mergedSince ? `&since=${encodeURIComponent(mergedSince.date)}` : '';
-    const sincePullsQualifier = mergedSince ? `+merged%3A%3E%3D${encodeURIComponent(mergedSince.date)}` : '';
     const commitsUrl = repo.hasDefaultBranchCommits
       ? `${repo.url}/commits?author=${encodedUser}${sinceQueryParam}`
       : `${repo.url}/pulls?q=is%3Apr+is%3Amerged+author%3A${encodedUser}${sincePullsQualifier}`;
@@ -346,26 +370,13 @@ function buildReposSection({ repos, truncated }) {
   return lines.join('\n');
 }
 
-function buildPrsSection({ prs, totalPrs, uniqueRepos, truncated }) {
-  if (totalPrs === 0 || prs.length === 0) {
-    return '_No merged open-source pull requests found yet._';
-  }
-
-  const recentPrs = prs.slice(0, maxPrs);
-  const prLabel = totalPrs === 1 ? 'merged PR' : 'merged PRs';
-  const repoLabel = uniqueRepos === 1 ? 'repository' : 'repositories';
-  const prCountText = truncated ? `${totalPrs}+` : `${totalPrs}`;
-  const repoCountText = truncated ? `${uniqueRepos}+` : `${uniqueRepos}`;
-  const suffix = totalPrs > recentPrs.length ? ` *(showing ${recentPrs.length} most recent)*` : '';
-
+function renderPrsTable(prs) {
   const lines = [
-    `**${prCountText} ${prLabel}** across **${repoCountText} ${repoLabel}**${suffix}`,
-    '',
     '| Repository | Pull Request | Commit | Merged |',
     '| :--- | :--- | :--- | :--- |',
   ];
 
-  for (const pr of recentPrs) {
+  for (const pr of prs) {
     const repoCell = `[\`${pr.repository.nameWithOwner}\`](${pr.repository.url})`;
     const title = formatPrTitle(pr.title);
     const prCell = `[${title} (#${pr.number})](${pr.url})`;
@@ -378,13 +389,209 @@ function buildPrsSection({ prs, totalPrs, uniqueRepos, truncated }) {
   return lines.join('\n');
 }
 
-function replaceMarkerSection(content, startMarker, endMarker, section) {
+function formatMoreSummary(chunk, totalText, singularLabel, pluralLabel) {
+  const count = chunk.items.length;
+  const label = count === 1 ? singularLabel : pluralLabel;
+  const range =
+    chunk.start === chunk.end
+      ? numberFormatter.format(chunk.start)
+      : `${numberFormatter.format(chunk.start)}–${numberFormatter.format(chunk.end)}`;
+  return `Show ${numberFormatter.format(count)} more ${label} (${range} of ${totalText})`;
+}
+
+function buildNestedDetails(items, startOffset, pageSize, renderTable, formatSummary) {
+  if (items.length === 0) {
+    return '';
+  }
+
+  const chunks = [];
+  for (let i = 0; i < items.length; i += pageSize) {
+    const slice = items.slice(i, i + pageSize);
+    const start = startOffset + i + 1;
+    const end = start + slice.length - 1;
+    chunks.push({ start, end, items: slice });
+  }
+
+  let nestedBlock = '';
+  for (let i = chunks.length - 1; i >= 0; i -= 1) {
+    const chunk = chunks[i];
+    const parts = [
+      '<details>',
+      `<summary>${formatSummary(chunk)}</summary>`,
+      '',
+      renderTable(chunk.items),
+    ];
+    if (nestedBlock) {
+      parts.push('', nestedBlock);
+    }
+    parts.push('', '</details>');
+    nestedBlock = parts.join('\n');
+  }
+
+  return nestedBlock;
+}
+
+function buildReposSection({ repos, truncated }, config) {
+  if (repos.length === 0) {
+    return {
+      content: '_No merged open-source repositories found yet._',
+      hasOverflow: false,
+      readmeCount: 0,
+    };
+  }
+
+  const effectiveReadmeMax =
+    config.readmeMaxRepos > 0 ? Math.max(config.maxRepos, config.readmeMaxRepos) : repos.length;
+  const readmeRepos = repos.slice(0, effectiveReadmeMax);
+  const initialRepos = readmeRepos.slice(0, config.maxRepos);
+  const remainingRepos = readmeRepos.slice(config.maxRepos);
+  const hasOverflow = repos.length > readmeRepos.length;
+
+  const totalCommits = repos.reduce((sum, repo) => sum + repo.commitCount, 0);
+  const repoLabel = repos.length === 1 ? 'repository' : 'repositories';
+  const commitLabel = totalCommits === 1 ? 'commit' : 'commits';
+  const repoCountText = formatCount(repos.length, truncated);
+  const commitCountText = formatCount(totalCommits, truncated);
+  const suffix = hasOverflow
+    ? ` *(showing top ${numberFormatter.format(readmeRepos.length)} by stars)*`
+    : '';
+
+  const parts = [
+    `**${repoCountText} ${repoLabel}** · **${commitCountText} ${commitLabel}**${suffix}`,
+    '',
+    renderReposTable(initialRepos, config),
+  ];
+
+  if (remainingRepos.length > 0) {
+    const details = buildNestedDetails(
+      remainingRepos,
+      initialRepos.length,
+      config.repoPageSize,
+      (slice) => renderReposTable(slice, config),
+      (chunk) => formatMoreSummary(chunk, repoCountText, 'repository', 'repositories'),
+    );
+    parts.push('', details);
+  }
+
+  if (hasOverflow) {
+    const contributionsHref = toPosixRelative(config.readmePath, config.contributionsPath);
+    parts.push('', `[View all ${repoCountText} ${repoLabel} →](${contributionsHref}#contributed-repositories)`);
+  }
+
+  return {
+    content: parts.join('\n'),
+    hasOverflow,
+    readmeCount: readmeRepos.length,
+  };
+}
+
+function buildPrsSection({ prs, totalPrs, uniqueRepos, truncated }, config) {
+  if (totalPrs === 0 || prs.length === 0) {
+    return {
+      content: '_No merged open-source pull requests found yet._',
+      hasOverflow: false,
+      readmeCount: 0,
+    };
+  }
+
+  const effectiveReadmeMax =
+    config.readmeMaxPrs > 0 ? Math.max(config.maxPrs, config.readmeMaxPrs) : prs.length;
+  const readmePrs = prs.slice(0, effectiveReadmeMax);
+  const initialPrs = readmePrs.slice(0, config.maxPrs);
+  const remainingPrs = readmePrs.slice(config.maxPrs);
+  const hasOverflow = prs.length > readmePrs.length;
+
+  const prLabel = totalPrs === 1 ? 'merged PR' : 'merged PRs';
+  const repoLabel = uniqueRepos === 1 ? 'repository' : 'repositories';
+  const prCountText = formatCount(totalPrs, truncated);
+  const repoCountText = formatCount(uniqueRepos, truncated);
+  const suffix = hasOverflow
+    ? ` *(showing ${numberFormatter.format(readmePrs.length)} most recent)*`
+    : '';
+
+  const parts = [
+    `**${prCountText} ${prLabel}** across **${repoCountText} ${repoLabel}**${suffix}`,
+    '',
+    renderPrsTable(initialPrs),
+  ];
+
+  if (remainingPrs.length > 0) {
+    const details = buildNestedDetails(
+      remainingPrs,
+      initialPrs.length,
+      config.prPageSize,
+      renderPrsTable,
+      (chunk) => formatMoreSummary(chunk, prCountText, 'PR', 'PRs'),
+    );
+    parts.push('', details);
+  }
+
+  if (hasOverflow) {
+    const contributionsHref = toPosixRelative(config.readmePath, config.contributionsPath);
+    parts.push('', `[View all ${prCountText} ${prLabel} →](${contributionsHref}#merged-pull-requests)`);
+  }
+
+  return {
+    content: parts.join('\n'),
+    hasOverflow,
+    readmeCount: readmePrs.length,
+  };
+}
+
+function buildContributionsDocument(stats, config) {
+  const { repos, prs, totalPrs, uniqueRepos, truncated } = stats;
+  const readmeHref = toPosixRelative(config.contributionsPath, config.readmePath);
+  const totalCommits = repos.reduce((sum, repo) => sum + repo.commitCount, 0);
+  const repoLabel = repos.length === 1 ? 'repository' : 'repositories';
+  const commitLabel = totalCommits === 1 ? 'commit' : 'commits';
+  const prLabel = totalPrs === 1 ? 'merged PR' : 'merged PRs';
+  const prRepoLabel = uniqueRepos === 1 ? 'repository' : 'repositories';
+  const repoCountText = formatCount(repos.length, truncated);
+  const commitCountText = formatCount(totalCommits, truncated);
+  const prCountText = formatCount(totalPrs, truncated);
+  const uniqueRepoCountText = formatCount(uniqueRepos, truncated);
+
+  const reposBody =
+    repos.length === 0
+      ? '_No merged open-source repositories found yet._'
+      : [
+          `**${repoCountText} ${repoLabel}** · **${commitCountText} ${commitLabel}**`,
+          '',
+          renderReposTable(repos, config),
+        ].join('\n');
+
+  const prsBody =
+    totalPrs === 0 || prs.length === 0
+      ? '_No merged open-source pull requests found yet._'
+      : [
+          `**${prCountText} ${prLabel}** across **${uniqueRepoCountText} ${prRepoLabel}**`,
+          '',
+          renderPrsTable(prs),
+        ].join('\n');
+
+  return [
+    '# All Open Source Contributions',
+    '',
+    `[← Back to profile](${readmeHref})`,
+    '',
+    '## Contributed Repositories',
+    '',
+    reposBody,
+    '',
+    '## Merged Pull Requests',
+    '',
+    prsBody,
+    '',
+  ].join('\n');
+}
+
+function replaceMarkerSection(content, startMarker, endMarker, section, filePath = 'README.md') {
   const startIdx = content.indexOf(startMarker);
   const endIdx = content.indexOf(endMarker);
 
   if (startIdx === -1 || endIdx === -1 || endIdx < startIdx) {
     throw new Error(
-      `Markers "${startMarker}" and "${endMarker}" were not found in ${readmePath}.`,
+      `Markers "${startMarker}" and "${endMarker}" were not found in ${filePath}.`,
     );
   }
 
@@ -395,30 +602,82 @@ function replaceMarkerSection(content, startMarker, endMarker, section) {
   return `${before}${eol}${normalizedSection}${eol}${after}`;
 }
 
-function updateReadme(content, reposSection, prsSection) {
-  const withRepos = replaceMarkerSection(content, REPOS_START_MARKER, REPOS_END_MARKER, reposSection);
-  return replaceMarkerSection(withRepos, PRS_START_MARKER, PRS_END_MARKER, prsSection);
+function updateReadme(content, reposSection, prsSection, filePath = 'README.md') {
+  const withRepos = replaceMarkerSection(content, REPOS_START_MARKER, REPOS_END_MARKER, reposSection, filePath);
+  return replaceMarkerSection(withRepos, PRS_START_MARKER, PRS_END_MARKER, prsSection, filePath);
 }
 
 async function main() {
-  const stats = await fetchMergedOssPrs(username);
-  const reposSection = buildReposSection(stats);
-  const prsSection = buildPrsSection(stats);
-  const currentReadme = fs.readFileSync(readmePath, 'utf8');
-  const updatedReadme = updateReadme(currentReadme, reposSection, prsSection);
+  const config = loadConfig(process.env);
+  if (!config.token) {
+    console.error('Error: GITHUB_TOKEN environment variable is required.');
+    process.exit(1);
+  }
 
-  if (updatedReadme === currentReadme) {
+  const stats = await fetchMergedOssPrs(config);
+  const reposResult = buildReposSection(stats, config);
+  const prsResult = buildPrsSection(stats, config);
+  const currentReadme = fs.readFileSync(config.readmePath, 'utf8');
+  const updatedReadme = updateReadme(currentReadme, reposResult.content, prsResult.content, config.readmePath);
+
+  let readmeChanged = false;
+  if (updatedReadme !== currentReadme) {
+    fs.writeFileSync(config.readmePath, updatedReadme, 'utf8');
+    readmeChanged = true;
+  }
+
+  const shouldWriteContributions =
+    reposResult.hasOverflow || prsResult.hasOverflow || fs.existsSync(config.contributionsPath);
+  let contributionsChanged = false;
+
+  if (shouldWriteContributions) {
+    const existingContributions = fs.existsSync(config.contributionsPath)
+      ? fs.readFileSync(config.contributionsPath, 'utf8')
+      : null;
+    const eol = existingContributions?.includes('\r\n')
+      ? '\r\n'
+      : currentReadme.includes('\r\n')
+        ? '\r\n'
+        : '\n';
+    const nextContributions = buildContributionsDocument(stats, config).replace(/\r?\n/g, eol);
+
+    if (nextContributions !== existingContributions) {
+      fs.writeFileSync(config.contributionsPath, nextContributions, 'utf8');
+      contributionsChanged = true;
+    }
+  }
+
+  if (!readmeChanged && !contributionsChanged) {
     console.log(`No changes needed (${stats.totalPrs} merged OSS PRs across ${stats.uniqueRepos} repos).`);
     return;
   }
 
-  fs.writeFileSync(readmePath, updatedReadme, 'utf8');
+  const updatedFiles = [
+    readmeChanged ? config.readmePath : null,
+    contributionsChanged ? config.contributionsPath : null,
+  ].filter(Boolean);
+
   console.log(
-    `Updated ${readmePath}: ${stats.totalPrs} merged OSS PRs across ${stats.uniqueRepos} repos (showing top ${Math.min(maxPrs, stats.prs.length)} PRs).`,
+    `Updated ${updatedFiles.join(', ')}: ${stats.totalPrs} merged OSS PRs (${prsResult.readmeCount} in README) across ${stats.uniqueRepos} repos (${reposResult.readmeCount} in README).`,
   );
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exit(1);
-});
+export {
+  buildContributionsDocument,
+  buildNestedDetails,
+  buildPrsSection,
+  buildReposSection,
+  loadConfig,
+  parseMergedSince,
+  updateReadme,
+};
+
+const isMainModule =
+  process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+
+if (isMainModule) {
+  main().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}

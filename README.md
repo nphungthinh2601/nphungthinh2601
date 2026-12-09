@@ -39,7 +39,7 @@ Focused on clean architecture, scalable systems, and automation.
 ## Open Source Contributions
 
 <!-- OSS-PRS:START -->
-**20 merged PRs** across **6 repositories** *(showing 10 most recent)*
+**20 merged PRs** across **6 repositories**
 
 | Repository | Pull Request | Commit | Merged |
 | :--- | :--- | :--- | :--- |
@@ -53,4 +53,22 @@ Focused on clean architecture, scalable systems, and automation.
 | [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | [MudDatePicker: Fix month navigation crash and wrong non-Gregorian d… (#14383)](https://github.com/MudBlazor/MudBlazor/pull/14383) | [`62b3c11`](https://github.com/MudBlazor/MudBlazor/commit/62b3c11ea4c9cdc9667f99d967f56a9e62a2fc69) | 2026-12-07 |
 | [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | [MudDataGrid: Return false for Empty filter on non-nullable value ty… (#14382)](https://github.com/MudBlazor/MudBlazor/pull/14382) | [`e55e857`](https://github.com/MudBlazor/MudBlazor/commit/e55e857df160395ddc61657af654559139589d35) | 2026-12-07 |
 | [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(compiler): fix conditional access on receiverless contracts and… (#2403)](https://github.com/neo-project/neo-devpack-dotnet/pull/2403) | [`c92af63`](https://github.com/neo-project/neo-devpack-dotnet/commit/c92af63a8badf5f36dec138464472e47007a2c46) | 2026-12-07 |
+
+<details>
+<summary>Show 10 more PRs (11–20 of 20)</summary>
+
+| Repository | Pull Request | Commit | Merged |
+| :--- | :--- | :--- | :--- |
+| [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(testing): seed TestEngine native init cache in isolated storage (#2405)](https://github.com/neo-project/neo-devpack-dotnet/pull/2405) | [`491a5a5`](https://github.com/neo-project/neo-devpack-dotnet/commit/491a5a5a6466c684c005481977c2f62f1665c168) | 2026-12-07 |
+| [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | [MudTimePicker: Fix step-60 crash, 12 PM toggle, Shift+ArrowRight at… (#14384)](https://github.com/MudBlazor/MudBlazor/pull/14384) | [`363d4c9`](https://github.com/MudBlazor/MudBlazor/commit/363d4c91e728da76e9533e62c0130d86cdaa1888) | 2026-12-07 |
+| [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | [MudDataGrid: Guard all intermediate nulls in nested property expres… (#14367)](https://github.com/MudBlazor/MudBlazor/pull/14367) | [`5c14de2`](https://github.com/MudBlazor/MudBlazor/commit/5c14de24f61264a22e4a4ac8862d2c1bc004a928) | 2026-12-07 |
+| [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(compiler): enforce strict inheritance in ProcessClass and gate… (#2401)](https://github.com/neo-project/neo-devpack-dotnet/pull/2401) | [`ef8380c`](https://github.com/neo-project/neo-devpack-dotnet/commit/ef8380cb4b3896e3787ecea0b5521c080d20c36c) | 2026-12-06 |
+| [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(compiler): always pack Framework.List&lt;T&gt; collection initializer… (#2402)](https://github.com/neo-project/neo-devpack-dotnet/pull/2402) | [`08c4603`](https://github.com/neo-project/neo-devpack-dotnet/commit/08c46031de7c3f5f5c0a2b4cb65e2c246d89df7b) | 2026-12-06 |
+| [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(testing): fix operand order in TestingApplicationEngine inequal… (#2404)](https://github.com/neo-project/neo-devpack-dotnet/pull/2404) | [`5aa21fe`](https://github.com/neo-project/neo-devpack-dotnet/commit/5aa21fec4ff029f38b33820d24caf97298b8ed97) | 2026-12-06 |
+| [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | [MudChart: HTML-encode SVG axis, row, and legend labels (#14369)](https://github.com/MudBlazor/MudBlazor/pull/14369) | [`782d500`](https://github.com/MudBlazor/MudBlazor/commit/782d500443057c927b3f25b324767885b870f0f4) | 2026-12-06 |
+| [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | [RangeConverter: Forward Culture and Format delegates to inner conve… (#14368)](https://github.com/MudBlazor/MudBlazor/pull/14368) | [`3068b8e`](https://github.com/MudBlazor/MudBlazor/commit/3068b8ef8671f651d971e78c3ec48d2c8d3eefb5) | 2026-12-06 |
+| [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | [fix(analyzer): parenthesize BigInteger explicit conversion in highe… (#2406)](https://github.com/neo-project/neo-devpack-dotnet/pull/2406) | [`3e470d8`](https://github.com/neo-project/neo-devpack-dotnet/commit/3e470d8f82d618987d6d86250d238eb1a6a233e8) | 2026-12-05 |
+| [`neo-project/neo`](https://github.com/neo-project/neo) | [Fix signed PUSHINT8/PUSHINT16 decoding and early key-count bound in… (#4867)](https://github.com/neo-project/neo/pull/4867) | [`158f4c3`](https://github.com/neo-project/neo/commit/158f4c36725bc9d84cbca4d2b7f8c8869ff129b0) | 2026-12-03 |
+
+</details>
 <!-- OSS-PRS:END -->

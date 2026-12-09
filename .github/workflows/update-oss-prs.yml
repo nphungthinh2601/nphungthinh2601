@@ -2,8 +2,8 @@ name: Update Open Source PRs
 
 on:
   schedule:
-    # Runs once every 24 hours (17:00 UTC / 00:00 GMT+7)
-    - cron: '0 17 * * *'
+    # Runs once every 24 hours (17:03 UTC / 00:03 GMT+7; off-peak minute reduces :00 cron queue delays)
+    - cron: '3 17 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,20 +29,26 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
+          MAX_REPOS: '10'
+          README_MAX_REPOS: '100'
           MAX_PRS: '10'
+          README_MAX_PRS: '100'
           MIN_STARS: '11'
           MERGED_SINCE: '2026-01-01'
           EXCLUDED_OWNERS: 'trinhxuanvy'
         run: node .github/scripts/update-oss-prs.mjs
 
-      - name: Commit and push if README changed
+      - name: Commit and push if files changed
         run: |
-          if git diff --quiet README.md; then
-            echo "No changes to README.md"
+          if [ -z "$(git status --porcelain -- README.md CONTRIBUTIONS.md)" ]; then
+            echo "No changes to README.md or CONTRIBUTIONS.md"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add -- README.md
+          if [ -e CONTRIBUTIONS.md ] || git ls-files --error-unmatch CONTRIBUTIONS.md >/dev/null 2>&1; then
+            git add -- CONTRIBUTIONS.md
+          fi
           git commit -m "chore: update open-source PRs in README"
           git push
