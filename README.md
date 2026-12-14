@@ -28,12 +28,12 @@ Focused on clean architecture, scalable systems, and automation.
 
 | Repository | Stars | Commits |
 | :--- | ---: | ---: |
-| [`duplicati/duplicati`](https://github.com/duplicati/duplicati) | 15,278 | [11](https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&since=2026-01-01) |
-| [`microsoft/garnet`](https://github.com/microsoft/garnet) | 12,123 | [1](https://github.com/microsoft/garnet/commits?author=nphungthinh2601&since=2026-01-01) |
-| [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | 10,686 | [9](https://github.com/MudBlazor/MudBlazor/commits?author=nphungthinh2601&since=2026-01-01) |
+| [`duplicati/duplicati`](https://github.com/duplicati/duplicati) | 15,331 | [11](https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&since=2026-01-01) |
+| [`microsoft/garnet`](https://github.com/microsoft/garnet) | 12,124 | [1](https://github.com/microsoft/garnet/commits?author=nphungthinh2601&since=2026-01-01) |
+| [`MudBlazor/MudBlazor`](https://github.com/MudBlazor/MudBlazor) | 10,685 | [9](https://github.com/MudBlazor/MudBlazor/commits?author=nphungthinh2601&since=2026-01-01) |
 | [`xoofx/markdig`](https://github.com/xoofx/markdig) | 5,366 | [3](https://github.com/xoofx/markdig/commits?author=nphungthinh2601&since=2026-01-01) |
 | [`neo-project/neo`](https://github.com/neo-project/neo) | 3,538 | [1](https://github.com/neo-project/neo/commits?author=nphungthinh2601&since=2026-01-01) |
-| [`NethermindEth/nethermind`](https://github.com/NethermindEth/nethermind) | 1,634 | [1](https://github.com/NethermindEth/nethermind/commits?author=nphungthinh2601&since=2026-01-01) |
+| [`NethermindEth/nethermind`](https://github.com/NethermindEth/nethermind) | 1,635 | [1](https://github.com/NethermindEth/nethermind/commits?author=nphungthinh2601&since=2026-01-01) |
 | [`neo-project/neo-devpack-dotnet`](https://github.com/neo-project/neo-devpack-dotnet) | 87 | [6](https://github.com/neo-project/neo-devpack-dotnet/commits?author=nphungthinh2601&since=2026-01-01) |
 <!-- OSS-REPOS:END -->
 
