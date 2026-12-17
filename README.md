@@ -40,17 +40,17 @@ Focused on clean architecture, scalable systems, and automation.
 ## Contributed Repositories
 
 <!-- OSS-REPOS:START -->
-**12 repositories** · **52 merged PRs/MRs** · **71 commits** across **2 platforms** (GitHub & GitLab)
+**12 repositories** · **54 merged PRs/MRs** · **77 commits** across **2 platforms** (GitHub & GitLab)
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="440">Repository</th><th align="right" width="120">Stars</th><th align="right" width="160">Merged PRs/MRs</th><th align="right" width="120">Commits</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td align="right">123,055</td><td align="right"><a href="https://github.com/2dust/v2rayN/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">14</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commits?author=nphungthinh2601&amp;since=2026-01-01">14</a></td></tr>
-    <tr><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td align="right">41,291</td><td align="right"><a href="https://github.com/nushell/nushell/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/nushell/nushell/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
-    <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td align="right">15,351</td><td align="right"><a href="https://github.com/duplicati/duplicati/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">5</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&amp;since=2026-01-01">11</a></td></tr>
-    <tr><td><a href="https://github.com/microsoft/garnet"><code>microsoft/garnet</code></a></td><td align="right">12,131</td><td align="right"><a href="https://github.com/microsoft/garnet/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/microsoft/garnet/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
+    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td align="right">123,066</td><td align="right"><a href="https://github.com/2dust/v2rayN/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">14</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commits?author=nphungthinh2601&amp;since=2026-01-01">14</a></td></tr>
+    <tr><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td align="right">41,294</td><td align="right"><a href="https://github.com/nushell/nushell/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/nushell/nushell/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
+    <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td align="right">15,351</td><td align="right"><a href="https://github.com/duplicati/duplicati/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">6</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&amp;since=2026-01-01">16</a></td></tr>
+    <tr><td><a href="https://github.com/microsoft/garnet"><code>microsoft/garnet</code></a></td><td align="right">12,132</td><td align="right"><a href="https://github.com/microsoft/garnet/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">4</a></td><td align="right"><a href="https://github.com/microsoft/garnet/commits?author=nphungthinh2601&amp;since=2026-01-01">4</a></td></tr>
     <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td align="right">10,686</td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">9</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commits?author=nphungthinh2601&amp;since=2026-01-01">9</a></td></tr>
     <tr><td><a href="https://github.com/AngleSharp/AngleSharp"><code>AngleSharp/AngleSharp</code></a></td><td align="right">5,550</td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/commits?author=nphungthinh2601&amp;since=2026-01-01">16</a></td></tr>
     <tr><td><a href="https://github.com/xoofx/markdig"><code>xoofx/markdig</code></a></td><td align="right">5,371</td><td align="right"><a href="https://github.com/xoofx/markdig/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/xoofx/markdig/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
@@ -79,13 +79,15 @@ Focused on clean architecture, scalable systems, and automation.
 ## Open Source Contributions
 
 <!-- OSS-PRS:START -->
-**52 merged PRs/MRs** across **12 repositories** (GitHub & GitLab)
+**54 merged PRs/MRs** across **12 repositories** (GitHub & GitLab)
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="240">Repository</th><th align="left" width="510">PR / MR</th><th align="right" width="90">Commit</th></tr>
   </thead>
   <tbody>
+    <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8242">fix(updatehelper): validate installDir before loading oem-update-key.txt (#8242)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/c1cdd9c1ab1adeb9f3e51d32621a98babb3cbb8b"><code>c1cdd9c</code></a></td></tr>
+    <tr><td><a href="https://github.com/microsoft/garnet"><code>microsoft/garnet</code></a></td><td><a href="https://github.com/microsoft/garnet/pull/2497">[Cluster] Validate CLUSTER SYNC payload bounds and return error on malforme… (#2497)</a></td><td align="right"><a href="https://github.com/microsoft/garnet/commit/c0246cf0fe38a9384c368b0db63b6396839d6d56"><code>c0246cf</code></a></td></tr>
     <tr><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td><a href="https://github.com/nushell/nushell/pull/19912">fix(rename): check missing --column keys against original record (#19912)</a></td><td align="right"><a href="https://github.com/nushell/nushell/commit/5723a752223c0563dbabc5c5be3d9baaafdf91b4"><code>5723a75</code></a></td></tr>
     <tr><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td><a href="https://github.com/nushell/nushell/pull/19913">fix(sqlite): forward optional and casing in SQLiteQueryBuilder::follow_path… (#19913)</a></td><td align="right"><a href="https://github.com/nushell/nushell/commit/f6d2626421e9259650a414ad4ca695040d356dcb"><code>f6d2626</code></a></td></tr>
     <tr><td><a href="https://github.com/OPCFoundation/UA-.NETStandard"><code>OPCFoundation/UA-.NETStandard</code></a></td><td><a href="https://github.com/OPCFoundation/UA-.NETStandard/pull/5336">fix(https): match sub-paths for root listener prefix in SharedKestrelHost (#5336)</a></td><td align="right"><a href="https://github.com/OPCFoundation/UA-.NETStandard/commit/d9582cbc26eecb7a2c83adf20549836d535f61e3"><code>d9582cb</code></a></td></tr>
@@ -94,19 +96,19 @@ Focused on clean architecture, scalable systems, and automation.
     <tr><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/8185">Fix Kubernetes service proxy pool race and stream/goroutine leaks (!8185)</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commit/e04789dab3b79e7c6ed163d130564e037aa33c14"><code>e04789d</code></a></td></tr>
     <tr><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/8183">Take exclusive lock in trace.Buffer.Finish and stop trace watch first (!8183)</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commit/1039c482029f1b64f02179079a8ce20d85bc3035"><code>1039c48</code></a></td></tr>
     <tr><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td><a href="https://github.com/nushell/nushell/pull/19911">fix(to yaml): accept --non-roundtrip lossy without --serialize (#19911)</a></td><td align="right"><a href="https://github.com/nushell/nushell/commit/943be8e78a9016df4acc44b68915cc5fc371c65e"><code>943be8e</code></a></td></tr>
-    <tr><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/8184">Close GCP Secret Manager gRPC client and guard nil checksum/response (!8184)</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commit/d6010b15a993c47cad5d04730f39b0de565f87a9"><code>d6010b1</code></a></td></tr>
-    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10863">fix(routing): validate position bounds and fix downward order in MoveRoutin… (#10863)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/f5299403bd6ae66159c917750cfd0e7c9d783490"><code>f529940</code></a></td></tr>
   </tbody>
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (11–20 of 52)</summary>
+<summary>Show 10 more PRs/MRs (11–20 of 54)</summary>
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="240">Repository</th><th align="left" width="510">PR / MR</th><th align="right" width="90">Commit</th></tr>
   </thead>
   <tbody>
+    <tr><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/8184">Close GCP Secret Manager gRPC client and guard nil checksum/response (!8184)</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commit/d6010b15a993c47cad5d04730f39b0de565f87a9"><code>d6010b1</code></a></td></tr>
+    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10863">fix(routing): validate position bounds and fix downward order in MoveRoutin… (#10863)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/f5299403bd6ae66159c917750cfd0e7c9d783490"><code>f529940</code></a></td></tr>
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10861">fix(pac): bind PAC listener to loopback and handle clients concurrently wit… (#10861)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/3dd55f6906c5b72bafb56567a5ff3ff0bbeedf9a"><code>3dd55f6</code></a></td></tr>
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10860">fix(windows): pass discrete schtasks /Delete arguments and clean up temp ta… (#10860)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/7bc0b74e12fa39178d4bf204c42dba2ce20a36c8"><code>7bc0b74</code></a></td></tr>
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10859">fix(singbox): convert nested logical geo rulesets and preserve inverted IP… (#10859)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/ad62563c0e4a90bfa0d910b2ee95686ed5119c84"><code>ad62563</code></a></td></tr>
@@ -115,19 +117,19 @@ Focused on clean architecture, scalable systems, and automation.
     <tr><td><a href="https://github.com/AngleSharp/AngleSharp"><code>AngleSharp/AngleSharp</code></a></td><td><a href="https://github.com/AngleSharp/AngleSharp/pull/1453">fix(css): eliminate unbounded recursion in CssTokenizer.Data (#1453)</a></td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/commit/fbdba428685449218577903d9155085b8a6a7474"><code>fbdba42</code></a></td></tr>
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10852">fix(profiles): project SubRemarks and compute post-sort maxSort in SortServ… (#10852)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/6e65d14889c2ac80e5375cfa679c12715d633f39"><code>6e65d14</code></a></td></tr>
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10851">fix(webapi): report failed phase when single-core update apply fails (#10851)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/0bebf30f428ef2372326033ec97007abc5a4c6ea"><code>0bebf30</code></a></td></tr>
-    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10850">fix(webapi): match operation policy routes case-insensitively and include c… (#10850)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/63dbbefebc5b8d6bf29ed02f3370fe60284355fa"><code>63dbbef</code></a></td></tr>
-    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10849">fix(webapi): set CurrentRuleVersion for newly created and preset-staged rou… (#10849)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/4938a2f262f0fc9474da2a8de00ab3cec1a5b9a8"><code>4938a2f</code></a></td></tr>
   </tbody>
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (21–30 of 52)</summary>
+<summary>Show 10 more PRs/MRs (21–30 of 54)</summary>
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="240">Repository</th><th align="left" width="510">PR / MR</th><th align="right" width="90">Commit</th></tr>
   </thead>
   <tbody>
+    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10850">fix(webapi): match operation policy routes case-insensitively and include c… (#10850)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/63dbbefebc5b8d6bf29ed02f3370fe60284355fa"><code>63dbbef</code></a></td></tr>
+    <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10849">fix(webapi): set CurrentRuleVersion for newly created and preset-staged rou… (#10849)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/4938a2f262f0fc9474da2a8de00ab3cec1a5b9a8"><code>4938a2f</code></a></td></tr>
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10848">fix(singbox): clone Global.PredefinedHosts before merging custom DNS hosts (#10848)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/75b01a8cdabbf8d598ba568b6a90ba35608e3485"><code>75b01a8</code></a></td></tr>
     <tr><td><a href="https://github.com/AngleSharp/AngleSharp"><code>AngleSharp/AngleSharp</code></a></td><td><a href="https://github.com/AngleSharp/AngleSharp/pull/1452">fix(text): make TextEncoding.Parse iterative and linear-time (#1452)</a></td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/commit/6c10dbea343b328a55200a930271424a8da9a604"><code>6c10dbe</code></a></td></tr>
     <tr><td><a href="https://github.com/AngleSharp/AngleSharp"><code>AngleSharp/AngleSharp</code></a></td><td><a href="https://github.com/AngleSharp/AngleSharp/pull/1454">fix(css): prevent 32-bit overflow in nth-* child selectors (#1454)</a></td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/commit/1c298962e159f65c1ebdfb7cfd40cec507120db2"><code>1c29896</code></a></td></tr>
@@ -136,19 +138,19 @@ Focused on clean architecture, scalable systems, and automation.
     <tr><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td><a href="https://github.com/2dust/v2rayN/pull/10840">fix(db): parameterize profile SQL queries in ConfigDbQuery and ConfigDbHand… (#10840)</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commit/a33ca90bb959ab4435b0e6e0434b55a1e694bab3"><code>a33ca90</code></a></td></tr>
     <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8244">fix(webserver): enforce token family revocation and request guards on /noti… (#8244)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/c235766bf87b3adf768fad26eb7672caecec43d8"><code>c235766</code></a></td></tr>
     <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8243">fix(remotecontrol): pin transport JWE/JWS algorithms, rotate client key, an… (#8243)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/5afe694fb7b32dd2127c578fdf5018b71f78f0b8"><code>5afe694</code></a></td></tr>
-    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14421">MudScrollSpy: Fix listener leaks and broken navigation between pages (#14421)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/6a61d0814feb1073c182fc57ba91c1e3ba1a200f"><code>6a61d08</code></a></td></tr>
-    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14420">ResizeObserver: Fix duplicate key crash in observe and resize callbacks (#14420)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/46e7daa71ff37d773c2c8e963e4b277f508dfc8a"><code>46e7daa</code></a></td></tr>
   </tbody>
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (31–40 of 52)</summary>
+<summary>Show 10 more PRs/MRs (31–40 of 54)</summary>
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="240">Repository</th><th align="left" width="510">PR / MR</th><th align="right" width="90">Commit</th></tr>
   </thead>
   <tbody>
+    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14421">MudScrollSpy: Fix listener leaks and broken navigation between pages (#14421)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/6a61d0814feb1073c182fc57ba91c1e3ba1a200f"><code>6a61d08</code></a></td></tr>
+    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14420">ResizeObserver: Fix duplicate key crash in observe and resize callbacks (#14420)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/46e7daa71ff37d773c2c8e963e4b277f508dfc8a"><code>46e7daa</code></a></td></tr>
     <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14422">BrowserViewportService: Keep resize updates working after navigation (#14422)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/da17a10aaf3bd74f3e5e4b4e9e267f5442451dc7"><code>da17a10</code></a></td></tr>
     <tr><td><a href="https://github.com/NethermindEth/nethermind"><code>NethermindEth/nethermind</code></a></td><td><a href="https://github.com/NethermindEth/nethermind/pull/16664">fix(trie,snap): slice pooled compact-path buffers and bound malformed GetTr… (#16664)</a></td><td align="right"><a href="https://github.com/NethermindEth/nethermind/commit/9affda8e259e3840c0dbfb96b12fc105d6c905fa"><code>9affda8</code></a></td></tr>
     <tr><td><a href="https://github.com/xoofx/markdig"><code>xoofx/markdig</code></a></td><td><a href="https://github.com/xoofx/markdig/pull/996">Fix NormalizeRenderer dropping delimiters on unclosed fenced code blocks (#… (#996)</a></td><td align="right"><a href="https://github.com/xoofx/markdig/commit/ac3831a2aeb79da963190d21b1380300c6f4b45b"><code>ac3831a</code></a></td></tr>
@@ -157,19 +159,19 @@ Focused on clean architecture, scalable systems, and automation.
     <tr><td><a href="https://github.com/microsoft/garnet"><code>microsoft/garnet</code></a></td><td><a href="https://github.com/microsoft/garnet/pull/2466">[Cluster] Validate MIGRATE SLOTSRANGE bounds before loop to prevent int ove… (#2466)</a></td><td align="right"><a href="https://github.com/microsoft/garnet/commit/e5226cd4cbdc7371d77c89e7420bd9f046012063"><code>e5226cd</code></a></td></tr>
     <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8210">fix(api): restrict /api/v1/bugreport/{reportid} to bug report temp files (#8210)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/46bea807d4c2346229fe125a4df3695fe5f2dd03"><code>46bea80</code></a></td></tr>
     <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8211">fix(autoupdater): check control_dir_v2/lock_v2 and POSIX lockf in IsServerR… (#8211)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/a6a4fc4020ccdda3b160329b732c41c45d7e2d27"><code>a6a4fc4</code></a></td></tr>
-    <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8209">fix(api): persist Backup.ConnectionStringID and preserve schedules in updat… (#8209)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/a3f5f7e7c22dfd7eeb94236a5b238660b3d9abc3"><code>a3f5f7e</code></a></td></tr>
-    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14383">MudDatePicker: Fix month navigation crash and wrong non-Gregorian dates (#14383)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/62b3c11ea4c9cdc9667f99d967f56a9e62a2fc69"><code>62b3c11</code></a></td></tr>
   </tbody>
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (41–50 of 52)</summary>
+<summary>Show 10 more PRs/MRs (41–50 of 54)</summary>
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="240">Repository</th><th align="left" width="510">PR / MR</th><th align="right" width="90">Commit</th></tr>
   </thead>
   <tbody>
+    <tr><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8209">fix(api): persist Backup.ConnectionStringID and preserve schedules in updat… (#8209)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/a3f5f7e7c22dfd7eeb94236a5b238660b3d9abc3"><code>a3f5f7e</code></a></td></tr>
+    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14383">MudDatePicker: Fix month navigation crash and wrong non-Gregorian dates (#14383)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/62b3c11ea4c9cdc9667f99d967f56a9e62a2fc69"><code>62b3c11</code></a></td></tr>
     <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14382">MudDataGrid: Return false for Empty filter on non-nullable value types (#14382)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/e55e857df160395ddc61657af654559139589d35"><code>e55e857</code></a></td></tr>
     <tr><td><a href="https://github.com/neo-project/neo-devpack-dotnet"><code>neo-project/neo-devpack-dotnet</code></a></td><td><a href="https://github.com/neo-project/neo-devpack-dotnet/pull/2403">fix(compiler): fix conditional access on receiverless contracts and multidi… (#2403)</a></td><td align="right"><a href="https://github.com/neo-project/neo-devpack-dotnet/commit/c92af63a8badf5f36dec138464472e47007a2c46"><code>c92af63</code></a></td></tr>
     <tr><td><a href="https://github.com/neo-project/neo-devpack-dotnet"><code>neo-project/neo-devpack-dotnet</code></a></td><td><a href="https://github.com/neo-project/neo-devpack-dotnet/pull/2405">fix(testing): seed TestEngine native init cache in isolated storage (#2405)</a></td><td align="right"><a href="https://github.com/neo-project/neo-devpack-dotnet/commit/491a5a5a6466c684c005481977c2f62f1665c168"><code>491a5a5</code></a></td></tr>
@@ -178,19 +180,19 @@ Focused on clean architecture, scalable systems, and automation.
     <tr><td><a href="https://github.com/neo-project/neo-devpack-dotnet"><code>neo-project/neo-devpack-dotnet</code></a></td><td><a href="https://github.com/neo-project/neo-devpack-dotnet/pull/2401">fix(compiler): enforce strict inheritance in ProcessClass and gate export c… (#2401)</a></td><td align="right"><a href="https://github.com/neo-project/neo-devpack-dotnet/commit/ef8380cb4b3896e3787ecea0b5521c080d20c36c"><code>ef8380c</code></a></td></tr>
     <tr><td><a href="https://github.com/neo-project/neo-devpack-dotnet"><code>neo-project/neo-devpack-dotnet</code></a></td><td><a href="https://github.com/neo-project/neo-devpack-dotnet/pull/2402">fix(compiler): always pack Framework.List&lt;T&gt; collection initializers as Neo… (#2402)</a></td><td align="right"><a href="https://github.com/neo-project/neo-devpack-dotnet/commit/08c46031de7c3f5f5c0a2b4cb65e2c246d89df7b"><code>08c4603</code></a></td></tr>
     <tr><td><a href="https://github.com/neo-project/neo-devpack-dotnet"><code>neo-project/neo-devpack-dotnet</code></a></td><td><a href="https://github.com/neo-project/neo-devpack-dotnet/pull/2404">fix(testing): fix operand order in TestingApplicationEngine inequality jump… (#2404)</a></td><td align="right"><a href="https://github.com/neo-project/neo-devpack-dotnet/commit/5aa21fec4ff029f38b33820d24caf97298b8ed97"><code>5aa21fe</code></a></td></tr>
-    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14369">MudChart: HTML-encode SVG axis, row, and legend labels (#14369)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/782d500443057c927b3f25b324767885b870f0f4"><code>782d500</code></a></td></tr>
-    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14368">RangeConverter: Forward Culture and Format delegates to inner converter (#14368)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/3068b8ef8671f651d971e78c3ec48d2c8d3eefb5"><code>3068b8e</code></a></td></tr>
   </tbody>
 </table>
 
 <details>
-<summary>Show 2 more PRs/MRs (51–52 of 52)</summary>
+<summary>Show 4 more PRs/MRs (51–54 of 54)</summary>
 
 <table width="100%">
   <thead>
     <tr><th align="left" width="240">Repository</th><th align="left" width="510">PR / MR</th><th align="right" width="90">Commit</th></tr>
   </thead>
   <tbody>
+    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14369">MudChart: HTML-encode SVG axis, row, and legend labels (#14369)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/782d500443057c927b3f25b324767885b870f0f4"><code>782d500</code></a></td></tr>
+    <tr><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td><a href="https://github.com/MudBlazor/MudBlazor/pull/14368">RangeConverter: Forward Culture and Format delegates to inner converter (#14368)</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commit/3068b8ef8671f651d971e78c3ec48d2c8d3eefb5"><code>3068b8e</code></a></td></tr>
     <tr><td><a href="https://github.com/neo-project/neo-devpack-dotnet"><code>neo-project/neo-devpack-dotnet</code></a></td><td><a href="https://github.com/neo-project/neo-devpack-dotnet/pull/2406">fix(analyzer): parenthesize BigInteger explicit conversion in higher-preced… (#2406)</a></td><td align="right"><a href="https://github.com/neo-project/neo-devpack-dotnet/commit/3e470d8f82d618987d6d86250d238eb1a6a233e8"><code>3e470d8</code></a></td></tr>
     <tr><td><a href="https://github.com/neo-project/neo"><code>neo-project/neo</code></a></td><td><a href="https://github.com/neo-project/neo/pull/4867">Fix signed PUSHINT8/PUSHINT16 decoding and early key-count bound in Helper.… (#4867)</a></td><td align="right"><a href="https://github.com/neo-project/neo/commit/158f4c36725bc9d84cbca4d2b7f8c8869ff129b0"><code>158f4c3</code></a></td></tr>
   </tbody>
