@@ -90,7 +90,7 @@ function renderGitHubContributorBannerSvg({ username, stats, sinceDate = null, t
   }
 
   const mergedPrs = stats?.mergedPrs ?? 0;
-  const prsOpened = stats?.prsOpened ?? mergedPrs;
+  const prsOpened = stats?.prsOpened ?? 0;
   const ossCommits = stats?.ossCommits ?? 0;
   const reviews = stats?.reviews ?? 0;
   const ossRepos = stats?.ossRepos ?? 0;

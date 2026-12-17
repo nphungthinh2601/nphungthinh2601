@@ -83,9 +83,31 @@ const USER_INFO_QUERY = `
     user(login: $login) {
       id
       contributionsCollection(from: $from) {
-        totalPullRequestContributions
         totalPullRequestReviewContributions
         totalIssueContributions
+      }
+    }
+  }
+`;
+
+const OPEN_PRS_QUERY = `
+  query ($searchQuery: String!, $cursor: String) {
+    search(query: $searchQuery, type: ISSUE, first: 100, after: $cursor) {
+      pageInfo {
+        hasNextPage
+        endCursor
+      }
+      nodes {
+        ... on PullRequest {
+          url
+          state
+          createdAt
+          repository {
+            nameWithOwner
+            isPrivate
+            stargazerCount
+          }
+        }
       }
     }
   }
@@ -420,6 +442,69 @@ async function fetchRepoCommitCounts(repos, userId, config) {
   return commitCounts;
 }
 
+function buildOpenOssPrSearchQuery(config) {
+  const user = config.username;
+  const excludedOwnerSet = new Set([user.toLowerCase(), ...config.excludedOwners]);
+  const ownerExclusions = [...excludedOwnerSet].map((owner) => `-user:${owner}`).join(' ');
+  const createdFilter = config.mergedSince ? `created:>=${config.mergedSince.date}` : '';
+  return [
+    'is:pr',
+    'is:open',
+    'is:public',
+    `author:${user}`,
+    ownerExclusions,
+    createdFilter,
+    'sort:updated-desc',
+  ]
+    .filter(Boolean)
+    .join(' ');
+}
+
+async function fetchOpenOssPrCount(config, graphqlFn = graphql) {
+  const excludedOwnerSet = new Set([config.username.toLowerCase(), ...config.excludedOwners]);
+  const searchQuery = buildOpenOssPrSearchQuery(config);
+  const openUrls = new Set();
+  let cursor = null;
+  let pages = 0;
+  const maxPages = 10; // GitHub Search API caps results at 1,000 items
+
+  while (pages < maxPages) {
+    const data = await graphqlFn(OPEN_PRS_QUERY, { searchQuery, cursor }, config);
+    const search = data?.search;
+    if (!search) {
+      throw new Error('GitHub GraphQL search response was empty.');
+    }
+
+    for (const node of search.nodes) {
+      if (!node?.url || !node.repository || node.repository.isPrivate) {
+        continue;
+      }
+      if (node.state && node.state !== 'OPEN') {
+        continue;
+      }
+      const owner = node.repository.nameWithOwner.split('/')[0].toLowerCase();
+      if (excludedOwnerSet.has(owner)) {
+        continue;
+      }
+      if ((node.repository.stargazerCount ?? 0) < config.minStars) {
+        continue;
+      }
+      if (config.mergedSince && (!node.createdAt || Date.parse(node.createdAt) < config.mergedSince.ms)) {
+        continue;
+      }
+      openUrls.add(node.url);
+    }
+
+    pages += 1;
+    if (!search.pageInfo.hasNextPage || !search.pageInfo.endCursor) {
+      break;
+    }
+    cursor = search.pageInfo.endCursor;
+  }
+
+  return openUrls.size;
+}
+
 async function fetchMergedOssPrs(config) {
   const user = config.username;
   const excludedOwnerSet = new Set([user.toLowerCase(), ...config.excludedOwners]);
@@ -497,8 +582,9 @@ async function fetchMergedOssPrs(config) {
   }
 
   const repoList = [...repoMap.values()];
-  const [{ userId, contributions }, gitlabData] = await Promise.all([
+  const [{ userId, contributions }, openOssPrCount, gitlabData] = await Promise.all([
     fetchUserInfo(user, config),
+    fetchOpenOssPrCount(config),
     fetchGitLabMergedOssPrs(config),
   ]);
   const commitCounts = await fetchRepoCommitCounts(repoList, userId, config);
@@ -515,7 +601,7 @@ async function fetchMergedOssPrs(config) {
 
   const githubStats = {
     mergedPrs: githubPrs.length,
-    prsOpened: Math.max(githubPrs.length, contributions?.totalPullRequestContributions ?? 0),
+    prsOpened: openOssPrCount,
     ossCommits: githubRepos.reduce((sum, repo) => sum + repo.commitCount, 0),
     reviews: contributions?.totalPullRequestReviewContributions ?? 0,
     ossRepos: githubRepos.length,
@@ -1055,8 +1141,10 @@ export {
   buildBannersSection,
   buildContributionsDocument,
   buildNestedDetails,
+  buildOpenOssPrSearchQuery,
   buildPrsSection,
   buildReposSection,
+  fetchOpenOssPrCount,
   loadConfig,
   parseMergedSince,
   updateReadme,

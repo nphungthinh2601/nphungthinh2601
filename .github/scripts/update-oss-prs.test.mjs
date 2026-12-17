@@ -3,8 +3,10 @@ import test from 'node:test';
 import { formatCompactStars, renderGitHubContributorBannerSvg } from './render-github-banner.mjs';
 import {
   buildBannersSection,
+  buildOpenOssPrSearchQuery,
   buildPrsSection,
   buildReposSection,
+  fetchOpenOssPrCount,
   loadConfig,
   updateReadme,
 } from './update-oss-prs.mjs';
@@ -115,4 +117,105 @@ test('mixed GitHub PRs, GitLab MRs, and contributor banners render properly', ()
     banners,
   );
   assert.match(readme, /https:\/\/contributors\.gitlab\.com\/users\/alice-gl\/banner\.svg/);
+});
+
+test('fetchOpenOssPrCount counts only eligible open OSS PRs and excludes closed PRs', async () => {
+  const config = loadConfig({
+    GITHUB_USERNAME: 'alice',
+    EXCLUDED_OWNERS: 'bob',
+    MIN_STARS: '11',
+    MERGED_SINCE: '2026-01-01',
+  });
+
+  const searchQuery = buildOpenOssPrSearchQuery(config);
+  assert.match(searchQuery, /\bis:pr\b/);
+  assert.match(searchQuery, /\bis:open\b/);
+  assert.match(searchQuery, /\bis:public\b/);
+  assert.match(searchQuery, /\bauthor:alice\b/);
+  assert.match(searchQuery, /-user:alice\b/);
+  assert.match(searchQuery, /-user:bob\b/);
+  assert.match(searchQuery, /\bcreated:>=2026-01-01\b/);
+
+  const calls = [];
+  const pages = [
+    {
+      search: {
+        pageInfo: { hasNextPage: true, endCursor: 'cursor-1' },
+        nodes: [
+          {
+            url: 'https://github.com/org/repo/pull/1',
+            state: 'OPEN',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/repo', isPrivate: false, stargazerCount: 100 },
+          },
+          {
+            url: 'https://github.com/org/repo/pull/2',
+            state: 'CLOSED',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/repo', isPrivate: false, stargazerCount: 100 },
+          },
+          {
+            url: 'https://github.com/org/repo/pull/3',
+            state: 'MERGED',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/repo', isPrivate: false, stargazerCount: 100 },
+          },
+          {
+            url: 'https://github.com/bob/repo/pull/4',
+            state: 'OPEN',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'bob/repo', isPrivate: false, stargazerCount: 500 },
+          },
+          {
+            url: 'https://github.com/org/small/pull/5',
+            state: 'OPEN',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/small', isPrivate: false, stargazerCount: 5 },
+          },
+          {
+            url: 'https://github.com/org/old/pull/6',
+            state: 'OPEN',
+            createdAt: '2025-12-31T23:59:59Z',
+            repository: { nameWithOwner: 'org/old', isPrivate: false, stargazerCount: 500 },
+          },
+          {
+            url: 'https://github.com/org/priv/pull/7',
+            state: 'OPEN',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/priv', isPrivate: true, stargazerCount: 500 },
+          },
+        ],
+      },
+    },
+    {
+      search: {
+        pageInfo: { hasNextPage: false, endCursor: null },
+        nodes: [
+          {
+            url: 'https://github.com/org/repo/pull/1',
+            state: 'OPEN',
+            createdAt: '2026-06-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/repo', isPrivate: false, stargazerCount: 100 },
+          },
+          {
+            url: 'https://github.com/org/repo/pull/8',
+            state: 'OPEN',
+            createdAt: '2026-07-01T00:00:00Z',
+            repository: { nameWithOwner: 'org/repo', isPrivate: false, stargazerCount: 11 },
+          },
+        ],
+      },
+    },
+  ];
+
+  const count = await fetchOpenOssPrCount(config, async (_query, variables) => {
+    calls.push(variables);
+    return pages[calls.length - 1];
+  });
+
+  assert.equal(count, 2);
+  assert.deepEqual(
+    calls.map((c) => c.cursor),
+    [null, 'cursor-1'],
+  );
 });
