@@ -25,10 +25,12 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Fetch merged open-source PRs and update README
+      - name: Fetch merged open-source PRs/MRs and update README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITLAB_USERNAME: ${{ github.repository_owner }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
           MAX_REPOS: '10'
           README_MAX_REPOS: '100'
           MAX_PRS: '10'
@@ -40,8 +42,8 @@ jobs:
 
       - name: Commit and push if files changed
         run: |
-          if [ -z "$(git status --porcelain -- README.md CONTRIBUTIONS.md)" ]; then
-            echo "No changes to README.md or CONTRIBUTIONS.md"
+          if [ -z "$(git status --porcelain -- README.md CONTRIBUTIONS.md assets)" ]; then
+            echo "No changes to README.md, CONTRIBUTIONS.md, or assets"
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -50,5 +52,8 @@ jobs:
           if [ -e CONTRIBUTIONS.md ] || git ls-files --error-unmatch CONTRIBUTIONS.md >/dev/null 2>&1; then
             git add -- CONTRIBUTIONS.md
           fi
-          git commit -m "chore: update open-source PRs in README"
+          if [ -d assets ] || git ls-files --error-unmatch assets >/dev/null 2>&1; then
+            git add -- assets
+          fi
+          git commit -m "chore: update open-source contributions in README"
           git push
