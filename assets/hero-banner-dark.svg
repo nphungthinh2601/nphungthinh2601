@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="210" viewBox="0 0 840 210" role="img" aria-label="nphungthinh2601 — Software Engineer · Ho Chi Minh City, Vietnam">
+  <title>nphungthinh2601 — Software Engineer</title>
+  <defs>
+    <clipPath id="card-clip">
+      <rect width="840" height="210" rx="12"/>
+    </clipPath>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#121822"/>
+      <stop offset="100%" stop-color="#0F1520"/>
+    </linearGradient>
+    <linearGradient id="top-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3FB950"/>
+      <stop offset="50%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#BC8CFF"/>
+    </linearGradient>
+    <linearGradient id="core-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3FB950"/>
+      <stop offset="50%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#BC8CFF"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-green" cx="68%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-violet" cx="15%" cy="15%" r="36%">
+      <stop offset="0%" stop-color="#BC8CFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#BC8CFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#30363D" fill-opacity="0.55"/>
+    </pattern>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .pulse-dot { animation: pulse 2.6s ease-in-out infinite; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    .flow-a { stroke-dasharray: 6 18; animation: dash 3.2s linear infinite; }
+    .flow-b { stroke-dasharray: 6 18; animation: dash 3.8s linear infinite reverse; }
+    .ring-spin { transform-origin: 672px 107px; animation: spin 36s linear infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 55% { opacity: 1; }
+      56%, 100% { opacity: 0; }
+    }
+    @keyframes dash {
+      to { stroke-dashoffset: -48; }
+    }
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Base canvas & atmospheric glows -->
+    <rect width="840" height="210" fill="url(#bg-grad)"/>
+    <rect width="840" height="210" fill="url(#dot-grid)"/>
+    <rect width="840" height="210" fill="url(#glow-blue)"/>
+    <rect width="840" height="210" fill="url(#glow-green)"/>
+    <rect width="840" height="210" fill="url(#glow-violet)"/>
+
+    <!-- Top gradient accent rail -->
+    <rect width="840" height="4" fill="url(#top-bar)"/>
+
+    <!-- Right-side Clean Architecture & Distributed Systems schematic -->
+    <g>
+      <!-- Concentric architecture rings -->
+      <circle cx="672" cy="107" r="82" fill="none" stroke="#30363D" stroke-width="1" stroke-dasharray="3 5" opacity="0.8"/>
+      <circle class="ring-spin" cx="672" cy="107" r="54" fill="none" stroke="#58A6FF" stroke-width="1" stroke-dasharray="6 8" opacity="0.35"/>
+
+      <!-- Static connector traces -->
+      <path d="M582 54 H632 L650 85" fill="none" stroke="#30363D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M762 54 H712 L694 85" fill="none" stroke="#30363D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M582 160 H632 L650 129" fill="none" stroke="#30363D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M762 160 H712 L694 129" fill="none" stroke="#30363D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Animated signal overlays -->
+      <path class="flow-a" d="M582 54 H632 L650 85" fill="none" stroke="#3FB950" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+      <path class="flow-b" d="M762 54 H712 L694 85" fill="none" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+      <path class="flow-b" d="M582 160 H632 L650 129" fill="none" stroke="#BC8CFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+      <path class="flow-a" d="M762 160 H712 L694 129" fill="none" stroke="#39C5CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+
+      <!-- Satellite node: Top-Left (Architecture) -->
+      <rect x="556" y="40" width="28" height="28" rx="8" fill="#161B22" stroke="#3FB950" stroke-width="1.25"/>
+      <circle cx="570" cy="54" r="4.5" fill="#3FB950"/>
+
+      <!-- Satellite node: Top-Right (Systems) -->
+      <rect x="760" y="40" width="28" height="28" rx="8" fill="#161B22" stroke="#58A6FF" stroke-width="1.25"/>
+      <circle cx="774" cy="54" r="4.5" fill="#58A6FF"/>
+
+      <!-- Satellite node: Bottom-Left (Automation) -->
+      <rect x="556" y="146" width="28" height="28" rx="8" fill="#161B22" stroke="#BC8CFF" stroke-width="1.25"/>
+      <circle cx="570" cy="160" r="4.5" fill="#BC8CFF"/>
+
+      <!-- Satellite node: Bottom-Right (Open Source) -->
+      <rect x="760" y="146" width="28" height="28" rx="8" fill="#161B22" stroke="#39C5CF" stroke-width="1.25"/>
+      <circle cx="774" cy="160" r="4.5" fill="#39C5CF"/>
+
+      <!-- Central Core Node -->
+      <rect x="646" y="81" width="52" height="52" rx="13" fill="#161B22" stroke="url(#core-stroke)" stroke-width="1.75"/>
+      <!-- Clean geometric code symbol </> -->
+      <path d="M663 101 L657 107 L663 113 M681 101 L687 107 L681 113 M675 99 L669 115" fill="none" stroke="#E6EDF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Left Content Zone -->
+    <!-- Status kicker -->
+    <circle class="pulse-dot" cx="46" cy="40" r="4" fill="#3FB950"/>
+    <text class="mono" x="58" y="44" font-size="12.5" font-weight="600" fill="#58A6FF">~/nphungthinh2601</text>
+
+    <!-- Main Handle -->
+    <text class="sans" x="40" y="96" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#F0F6FC">nphungthinh2601<tspan class="cursor" fill="#3FB950" font-weight="600">_</tspan></text>
+
+    <!-- Role & Location -->
+    <text class="sans" x="40" y="128" font-size="15.5" font-weight="500" fill="#8B949E">Software Engineer  ·  Ho Chi Minh City, Vietnam</text>
+
+    <!-- Specialty chips -->
+    <g>
+      <rect x="40" y="150" width="166" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="54" cy="164" r="3.5" fill="#3FB950"/>
+      <text class="mono" x="64" y="168" font-size="11.5" font-weight="500" fill="#C9D1D9">Clean Architecture</text>
+
+      <rect x="216" y="150" width="152" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="230" cy="164" r="3.5" fill="#58A6FF"/>
+      <text class="mono" x="240" y="168" font-size="11.5" font-weight="500" fill="#C9D1D9">Scalable Systems</text>
+
+      <rect x="378" y="150" width="110" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="392" cy="164" r="3.5" fill="#BC8CFF"/>
+      <text class="mono" x="402" y="168" font-size="11.5" font-weight="500" fill="#C9D1D9">Automation</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer hairline border -->
+  <rect x="0.5" y="0.5" width="839" height="209" rx="12" fill="none" stroke="#30363D" stroke-width="1"/>
+</svg>

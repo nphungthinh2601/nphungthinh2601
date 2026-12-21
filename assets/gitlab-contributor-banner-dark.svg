@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" role="img" aria-label="GitLab Contributor Stats">
+  <title>GitLab Contributor Stats</title>
+  
+
+  <defs>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+    <feOffset dx="0" dy="2" result="offsetblur"/>
+    <feComponentTransfer>
+      <feFuncA type="linear" slope="0.2"/>
+    </feComponentTransfer>
+    <feMerge>
+      <feMergeNode/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
+
+
+  <style>
+  .background { fill: #FFFFFF; }
+  .text-primary { fill: #171321; }
+  .text-secondary { fill: #74717A; }
+  .divider { stroke: #D1D0D3; }
+  .bar-background { fill: #D1D0D3; }
+  .border { stroke: #D1D0D3; }
+  .text-accent { fill: #5943B6; }
+
+  .background { fill: #18171c; }
+    .text-primary { fill: #FFFFFF; }
+    .text-secondary { fill: #A2A1A6; }
+    .divider { stroke: #45424D; }
+    .bar-background { fill: #45424D; }
+    .border { stroke: #45424D; }
+    .text-accent { fill: #CEB3EF; }
+
+</style>
+
+
+  <rect class="background" width="840" height="200" rx="8"/>
+  <rect class="border" x="0.5" y="0.5" width="839" height="199" rx="8" fill="none" stroke-width="1"/>
+<!-- Left: Badge & Score -->
+  <g>
+    <svg
+      x="38"
+      y="20"
+      width="70"
+      height="70"
+      viewBox="0 0 200 200"
+      filter="url(#shadow)"
+    >
+      
+<g clip-path="url(#clip0_6_65)">
+<g filter="url(#filter0_d_6_65)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M148 7H52C36.536 7 24 19.536 24 35V106.77C24 119.26 28.8681 131.257 37.5706 140.216L79.9162 183.807C90.9127 195.127 109.087 195.127 120.084 183.807L162.429 140.216C171.132 131.257 176 119.26 176 106.77V35C176 19.536 163.464 7 148 7Z" fill="white" fill-opacity="0.01" shape-rendering="crispEdges"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M52 15C40.9543 15 32 23.9543 32 35V106.77C32 117.178 36.0567 127.176 43.3088 134.641L85.6544 178.232C93.5091 186.318 106.491 186.318 114.346 178.232L156.691 134.641C163.943 127.176 168 117.178 168 106.77V35C168 23.9543 159.046 15 148 15H52ZM100 130C122.091 130 140 112.091 140 90C140 67.9086 122.091 50 100 50C77.9086 50 60 67.9086 60 90C60 112.091 77.9086 130 100 130Z" fill="#FCA428"/>
+<g filter="url(#filter1_di_6_65)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M52 15C40.9543 15 32 23.9543 32 35V106.77C32 117.178 36.0567 127.176 43.3088 134.641L85.6544 178.232C93.5091 186.318 106.491 186.318 114.346 178.232L156.691 134.641C163.943 127.176 168 117.178 168 106.77V35C168 23.9543 159.046 15 148 15H52ZM100 130C122.091 130 140 112.091 140 90C140 67.9086 122.091 50 100 50C77.9086 50 60 67.9086 60 90C60 112.091 77.9086 130 100 130Z" fill="white" fill-opacity="0.01" shape-rendering="crispEdges"/>
+</g>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M52 15C40.9543 15 32 23.9543 32 35V106.77C32 117.178 36.0567 127.176 43.3088 134.641L85.6544 178.232C93.5091 186.318 106.491 186.318 114.346 178.232L156.691 134.641C163.943 127.176 168 117.178 168 106.77V35C168 23.9543 159.046 15 148 15H52ZM100 130C122.091 130 140 112.091 140 90C140 67.9086 122.091 50 100 50C77.9086 50 60 67.9086 60 90C60 112.091 77.9086 130 100 130Z" fill="url(#paint0_linear_6_65)"/>
+<g filter="url(#filter2_di_6_65)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M100 122C117.673 122 132 107.673 132 90C132 72.3269 117.673 58 100 58C82.3269 58 68 72.3269 68 90C68 107.673 82.3269 122 100 122ZM89.68 105C89.68 105.552 90.1277 106 90.68 106H110.76C111.312 106 111.76 105.552 111.76 105V100.79C111.76 100.238 111.312 99.79 110.76 99.79H106.044C105.492 99.79 105.044 99.3423 105.044 98.79V73.42C105.044 72.8678 104.596 72.42 104.044 72.42H97.7699C97.5643 72.42 97.3637 72.4834 97.1954 72.6015L90.0136 77.6414C89.7468 77.8286 89.588 78.1341 89.588 78.46V83.6231C89.588 84.4384 90.5111 84.911 91.1725 84.4345L96.5595 80.5536C97.2209 80.0771 98.144 80.5497 98.144 81.365V98.79C98.144 99.3423 97.6963 99.79 97.144 99.79H90.68C90.1277 99.79 89.68 100.238 89.68 100.79V105Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M100 122C117.673 122 132 107.673 132 90C132 72.3269 117.673 58 100 58C82.3269 58 68 72.3269 68 90C68 107.673 82.3269 122 100 122ZM89.68 105C89.68 105.552 90.1277 106 90.68 106H110.76C111.312 106 111.76 105.552 111.76 105V100.79C111.76 100.238 111.312 99.79 110.76 99.79H106.044C105.492 99.79 105.044 99.3423 105.044 98.79V73.42C105.044 72.8678 104.596 72.42 104.044 72.42H97.7699C97.5643 72.42 97.3637 72.4834 97.1954 72.6015L90.0136 77.6414C89.7468 77.8286 89.588 78.1341 89.588 78.46V83.6231C89.588 84.4384 90.5111 84.911 91.1725 84.4345L96.5595 80.5536C97.2209 80.0771 98.144 80.5497 98.144 81.365V98.79C98.144 99.3423 97.6963 99.79 97.144 99.79H90.68C90.1277 99.79 89.68 100.238 89.68 100.79V105Z" fill="url(#paint1_linear_6_65)" style="mix-blend-mode:multiply"/>
+</g>
+<g filter="url(#filter3_iii_6_65)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M52 7H148C163.464 7 176 19.536 176 35V106.77C176 119.26 171.132 131.257 162.429 140.216L120.084 183.807C109.087 195.127 90.9127 195.127 79.9162 183.807L37.5706 140.216C28.8681 131.257 24 119.26 24 106.77V35C24 19.536 36.536 7 52 7ZM52 15C40.9543 15 32 23.9543 32 35V106.77C32 117.178 36.0567 127.176 43.3088 134.641L85.6544 178.232C93.5091 186.318 106.491 186.318 114.346 178.232L156.691 134.641C163.943 127.176 168 117.178 168 106.77V35C168 23.9543 159.046 15 148 15H52ZM140 90C140 112.091 122.091 130 100 130C77.9086 130 60 112.091 60 90C60 67.9086 77.9086 50 100 50C122.091 50 140 67.9086 140 90ZM100 122C117.673 122 132 107.673 132 90C132 72.3269 117.673 58 100 58C82.3269 58 68 72.3269 68 90C68 107.673 82.3269 122 100 122ZM89.68 105C89.68 105.552 90.1277 106 90.68 106H110.76C111.312 106 111.76 105.552 111.76 105V100.79C111.76 100.238 111.312 99.79 110.76 99.79H106.044C105.492 99.79 105.044 99.3423 105.044 98.79V73.42C105.044 72.8677 104.596 72.42 104.044 72.42H97.7699C97.5643 72.42 97.3637 72.4834 97.1954 72.6014L90.0136 77.6413C89.7468 77.8286 89.588 78.134 89.588 78.4599V83.6231C89.588 84.4383 90.5111 84.911 91.1725 84.4344L96.5595 80.5535C97.2209 80.077 98.144 80.5497 98.144 81.3649V98.79C98.144 99.3423 97.6963 99.79 97.144 99.79H90.68C90.1277 99.79 89.68 100.238 89.68 100.79V105Z" fill="url(#paint2_radial_6_65)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_6_65" x="21" y="7" width="160" height="193.297" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_6_65"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_6_65" result="shape"/>
+</filter>
+<filter id="filter1_di_6_65" x="31" y="15" width="138" height="170.297" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1" dy="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+<feBlend mode="multiply" in2="BackgroundImageFix" result="effect1_dropShadow_6_65"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_6_65" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="1"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="multiply" in2="shape" result="effect2_innerShadow_6_65"/>
+</filter>
+<filter id="filter2_di_6_65" x="67" y="58" width="66" height="65" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-1" dy="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+<feBlend mode="multiply" in2="BackgroundImageFix" result="effect1_dropShadow_6_65"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_6_65" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="1"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="multiply" in2="shape" result="effect2_innerShadow_6_65"/>
+</filter>
+<filter id="filter3_iii_6_65" x="24" y="6" width="153" height="187.297" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="-1"/>
+<feGaussianBlur stdDeviation="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.8 0"/>
+<feBlend mode="multiply" in2="shape" result="effect1_innerShadow_6_65"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="1" dy="1"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.8 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_6_65" result="effect2_innerShadow_6_65"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="0.5" dy="0.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="effect2_innerShadow_6_65" result="effect3_innerShadow_6_65"/>
+</filter>
+<linearGradient id="paint0_linear_6_65" x1="80.1348" y1="15" x2="134.924" y2="178.216" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="1" stop-opacity="0.15"/>
+</linearGradient>
+<linearGradient id="paint1_linear_6_65" x1="90.6517" y1="58" x2="107.91" y2="122" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0"/>
+<stop offset="1" stop-opacity="0.15"/>
+</linearGradient>
+<radialGradient id="paint2_radial_6_65" cx="0" cy="0" r="1" gradientTransform="matrix(46 172.5 -150.147 71.0252 76 7)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F5F3F0"/>
+<stop offset="0.727057" stop-color="#C5BFB4"/>
+<stop offset="1" stop-color="#5D5D5C"/>
+</radialGradient>
+<clipPath id="clip0_6_65">
+<rect width="200" height="200" fill="white"/>
+</clipPath>
+</defs>
+
+    </svg>
+    
+      <text class="text-secondary" x="73" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+        Level 1
+      </text>
+    
+    <text class="text-primary" x="73" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+      356
+    </text>
+  </g>
+
+  <line class="divider" x1="145" y1="20" x2="145" y2="140" stroke-width="1"/>
+
+   <!-- Top Right: Username -->
+    <a href="https://contributors.gitlab.com/users/nphungthinh2601" target="_blank">
+    <text class="text-primary" x="820" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" text-decoration="underline" font-weight="600" text-anchor="end">
+        @nphungthinh2601
+      </text>
+    </a>
+
+    <!-- Right: Achievement Badges -->
+    <g>
+  
+</g>
+
+
+
+  <!-- Column 1: Code & Discuss -->
+  <g>
+    <rect class="bar-background" x="165" y="72" width="200" height="5" rx="2"/>
+<rect x="165" y="72" width="200.0" height="5" fill="#E24329" rx="2"/>
+<svg x="165" y="84" width="12" height="12" viewBox="0 0 16 16" color="#E24329">
+  <path fill="currentColor" fill-rule="evenodd" d="M9.424 2.023a.75.75 0 0 1 .556.904L7.48 13.42a.75.75 0 0 1-1.46-.348L8.52 2.58a.75.75 0 0 1 .904-.556ZM11.16 4.22a.75.75 0 0 1 1.06 0l3.25 3.25L16 8l-.53.53l-3.25 3.25a.75.75 0 1 1-1.06-1.06L13.88 8l-2.72-2.72a.75.75 0 0 1 0-1.06M4.84 5.28a.75.75 0 1 0-1.06-1.06L.53 7.47L0 8l.53.53l3.25 3.25a.75.75 0 0 0 1.06-1.06L2.12 8z" clip-rule="evenodd"/>
+</svg>
+<text class="text-primary" x="185" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+  Code
+</text>
+<text class="text-accent" x="365" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" text-anchor="end">
+  340
+</text>
+
+    <rect class="bar-background" x="165" y="112" width="200" height="5" rx="2"/>
+<rect x="165" y="112" width="0.0" height="5" fill="#7759C2" rx="2"/>
+<svg x="165" y="124" width="12" height="12" viewBox="0 0 16 16" color="#7759C2">
+  <path fill="currentColor" fill-rule="evenodd" d="M0 4a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H4.063L1.28 15.78A.75.75 0 0 1 0 15.25zm3-1.5A1.5 1.5 0 0 0 1.5 4v9.44l1.723-1.72l.22-.22H13a1.5 1.5 0 0 0 1.5-1.5V4A1.5 1.5 0 0 0 13 2.5z" clip-rule="evenodd"/>
+</svg>
+<text class="text-primary" x="185" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+  Discuss
+</text>
+<text class="text-accent" x="365" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" text-anchor="end">
+  0
+</text>
+
+  </g>
+
+  <!-- Column 2: Plan & Translate -->
+  <g>
+    <rect class="bar-background" x="390" y="72" width="200" height="5" rx="2"/>
+<rect x="390" y="72" width="9.4" height="5" fill="#FCA326" rx="2"/>
+<svg x="390" y="84" width="12" height="12" viewBox="0 0 16 16" color="#FCA326">
+  <path fill="currentColor" fill-rule="evenodd" d="M11.25 1a.75.75 0 0 1 .75.75V3h2a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h2V1.75a.75.75 0 0 1 1.5 0V3h5V1.75a.75.75 0 0 1 .75-.75M2.5 7.5v6h11v-6zm0-1.5h11V4.5h-11zm7.78 2.97a.75.75 0 0 1 0 1.06l-2.25 2.25a.75.75 0 0 1-1.06 0l-1.25-1.25a.75.75 0 1 1 1.06-1.06l.72.72l1.72-1.72a.75.75 0 0 1 1.06 0" clip-rule="evenodd"/>
+</svg>
+<text class="text-primary" x="410" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+  Plan
+</text>
+<text class="text-accent" x="590" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" text-anchor="end">
+  16
+</text>
+
+    <rect class="bar-background" x="390" y="112" width="200" height="5" rx="2"/>
+<rect x="390" y="112" width="0.0" height="5" fill="#6FDAC9" rx="2"/>
+<svg x="390" y="124" width="12" height="12" viewBox="0 0 16 16" color="#6FDAC9">
+  <path fill="currentColor" fill-rule="evenodd" d="M8 14.5c.23 0 .843-.226 1.487-1.514c.306-.612.563-1.37.742-2.236H5.771c.179.866.436 1.624.742 2.236C7.157 14.274 7.77 14.5 8 14.5M5.554 9.25a14.4 14.4 0 0 1 0-2.5h4.892a14.5 14.5 0 0 1 0 2.5zm6.203 1.5c-.224 1.224-.593 2.308-1.066 3.168a6.53 6.53 0 0 0 3.2-3.168zm2.623-1.5h-2.43a16 16 0 0 0 0-2.5h2.429a6.5 6.5 0 0 1 0 2.5Zm-10.331 0H1.62a6.5 6.5 0 0 1 0-2.5h2.43a16 16 0 0 0 0 2.5Zm-1.94 1.5h2.134c.224 1.224.593 2.308 1.066 3.168a6.53 6.53 0 0 1-3.2-3.168m3.662-5.5h4.458c-.179-.866-.436-1.624-.742-2.236C8.843 1.726 8.23 1.5 8 1.5s-.843.226-1.487 1.514c-.306.612-.563 1.37-.742 2.236m5.986 0h2.134a6.53 6.53 0 0 0-3.2-3.168c.473.86.842 1.944 1.066 3.168M5.31 2.082c-.473.86-.842 1.944-1.066 3.168H2.109a6.53 6.53 0 0 1 3.2-3.168ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0" clip-rule="evenodd"/>
+</svg>
+<text class="text-primary" x="410" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+  Translate
+</text>
+<text class="text-accent" x="590" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" text-anchor="end">
+  0
+</text>
+
+  </g>
+
+  <!-- Column 3: Engage & Other -->
+  <g>
+    <rect class="bar-background" x="620" y="72" width="200" height="5" rx="2"/>
+<rect x="620" y="72" width="0.0" height="5" fill="#A989F5" rx="2"/>
+<svg x="620" y="84" width="12" height="12" viewBox="0 0 16 16" color="#A989F5">
+  <path fill="currentColor" fill-rule="evenodd" d="M6.5 4a1.5 1.5 0 1 1-3 0a1.5 1.5 0 0 1 3 0m.63 2.113a3 3 0 1 0-4.259 0A4 4 0 0 0 1 9.5V13a2 2 0 0 0 2 2h4c.597 0 1.134-.262 1.5-.677c.366.415.903.677 1.5.677h3a2 2 0 0 0 2-2v-2c0-1.218-.622-2.29-1.565-2.917a2.5 2.5 0 1 0-3.87 0q-.363.242-.656.564a4 4 0 0 0-1.78-2.534ZM5 7a2.5 2.5 0 0 0-2.5 2.5V13a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5V9.5A2.5 2.5 0 0 0 5 7m7.5-.5a1 1 0 1 1-2 0a1 1 0 0 1 2 0m-1 2.5a2 2 0 0 0-2 2v2a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5v-2a2 2 0 0 0-2-2" clip-rule="evenodd"/>
+</svg>
+<text class="text-primary" x="640" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+  Engage
+</text>
+<text class="text-accent" x="820" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" text-anchor="end">
+  0
+</text>
+
+    <rect class="bar-background" x="620" y="112" width="200" height="5" rx="2"/>
+<rect x="620" y="112" width="0.0" height="5" fill="#FFB9C9" rx="2"/>
+<svg x="620" y="124" width="12" height="12" viewBox="0 0 16 16" color="#FFB9C9">
+  <path fill="currentColor" d="M7.454 1.694a.591.591 0 0 1 1.092 0l1.585 3.81a.25.25 0 0 0 .21.154l4.114.33a.591.591 0 0 1 .338 1.038L11.658 9.71a.25.25 0 0 0-.08.247l.957 4.015a.591.591 0 0 1-.883.641l-3.522-2.15a.25.25 0 0 0-.26 0l-3.522 2.15a.591.591 0 0 1-.883-.641l.957-4.015a.25.25 0 0 0-.08-.247L1.207 7.026a.591.591 0 0 1 .338-1.038l4.113-.33a.25.25 0 0 0 .211-.153z"/>
+</svg>
+<text class="text-primary" x="640" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">
+  Other
+</text>
+<text class="text-accent" x="820" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" text-anchor="end">
+  0
+</text>
+
+  </g>
+
+  <!-- Footer -->
+  <line class="divider" x1="20" y1="150" x2="820" y2="150" stroke-width="1"/>
+
+  <!-- GitLab Tanuki Logo -->
+  <g transform="translate(12, 156) scale(0.08)">
+    <path fill="#e24329" d="M265.26416,174.37243l-.2134-.55822-21.19899-55.30908c-.4236-1.08359-1.18542-1.99642-2.17699-2.62689-.98837-.63373-2.14749-.93253-3.32305-.87014-1.1689.06239-2.29195.48925-3.20809,1.21821-.90957.73554-1.56629,1.73047-1.87493,2.85346l-14.31327,43.80662h-57.90965l-14.31327-43.80662c-.30864-1.12299-.96536-2.11791-1.87493-2.85346-.91614-.72895-2.03911-1.15582-3.20809-1.21821-1.17548-.06239-2.33468.23641-3.32297.87014-.99166.63047-1.75348,1.5433-2.17707,2.62689l-21.19891,55.31237-.21348.55493c-6.28158,16.38521-.92929,34.90803,13.05891,45.48782.02621.01641.04922.03611.07552.05582l.18719.14119,32.29094,24.17392,15.97151,12.09024,9.71951,7.34871c2.34117,1.77316,5.57877,1.77316,7.92002,0l9.71943-7.34871,15.96822-12.09024,32.48142-24.31511c.02958-.02299.05588-.04269.08538-.06568,13.97834-10.57977,19.32735-29.09604,13.04905-45.47796Z"/>
+<path fill="#fc6d26" d="M265.26416,174.37243l-.2134-.55822c-10.5174,2.16062-20.20405,6.6099-28.49844,12.81593-.1346.0985-25.20497,19.05805-46.55171,35.19699,15.84998,11.98517,29.6477,22.40405,29.6477,22.40405l32.48142-24.31511c.02958-.02299.05588-.04269.08538-.06568,13.97834-10.57977,19.32735-29.09604,13.04905-45.47796Z"/>
+<path fill="#fca326" d="M160.34962,244.23117l15.97151,12.09024,9.71951,7.34871c2.34117,1.77316,5.57877,1.77316,7.92002,0l9.71943-7.34871,15.96822-12.09024s-13.79772-10.41888-29.6477-22.40405c-15.85327,11.98517-29.65099,22.40405-29.65099,22.40405Z"/>
+<path fill="#fc6d26" d="M143.44561,186.63014c-8.29111-6.20274-17.97446-10.65531-28.49507-12.81264l-.21348.55493c-6.28158,16.38521-.92929,34.90803,13.05891,45.48782.02621.01641.04922.03611.07552.05582l.18719.14119,32.29094,24.17392s13.79772-10.41888,29.65099-22.40405c-21.34673-16.13894-46.42031-35.09848-46.55499-35.19699Z"/>
+
+  </g>
+
+  <a href="https://contributors.gitlab.com/" target="_blank">
+    <text x="42" y="176" fill="#FC6D26" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" style="cursor: pointer;">
+      GitLab Contributor Platform
+    </text>
+  </a>
+
+  <text class="text-secondary" x="820" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" text-anchor="end">
+    Updated Dec 21, 2026
+  </text>
+</svg>

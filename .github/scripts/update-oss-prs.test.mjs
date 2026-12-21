@@ -8,6 +8,9 @@ import {
   buildReposSection,
   fetchOpenOssPrCount,
   loadConfig,
+  resolveGitHubAvatarUrl,
+  resolveGitLabAvatarUrl,
+  transformGitLabBannerSvg,
   updateReadme,
 } from './update-oss-prs.mjs';
 
@@ -30,6 +33,7 @@ test('renderGitHubContributorBannerSvg outputs 840x200 light/dark SVGs matching 
       theme,
     });
     assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg" width="840" height="200"/);
+    assert.doesNotMatch(svg, /github-gradient/);
     assert.match(svg, /@a&lt;b&amp;c/);
     assert.match(svg, /228\.5k★ repos · Since 2026-01-01/);
     assert.match(svg, /<\/svg>\n$/);
@@ -48,7 +52,8 @@ test('mixed GitHub PRs, GitLab MRs, and contributor banners render properly', ()
       platform: 'github',
       nameWithOwner: 'org/gh-repo',
       url: 'https://github.com/org/gh-repo',
-      stargazerCount: 500,
+      avatarUrl: 'https://avatars.githubusercontent.com/u/1?s=40&v=4',
+      stargazerCount: 15420,
       prCount: 2,
       commitCount: 3,
       hasDefaultBranchCommits: true,
@@ -57,6 +62,7 @@ test('mixed GitHub PRs, GitLab MRs, and contributor banners render properly', ()
       platform: 'gitlab',
       nameWithOwner: 'gitlab-org/gl-repo',
       url: 'https://gitlab.com/gitlab-org/gl-repo',
+      avatarUrl: 'https://gitlab.com/uploads/-/system/project/avatar/1/logo.png',
       defaultBranch: 'main',
       stargazerCount: 400,
       prCount: 1,
@@ -71,7 +77,11 @@ test('mixed GitHub PRs, GitLab MRs, and contributor banners render properly', ()
       title: 'Fix runner race',
       url: 'https://gitlab.com/gitlab-org/gl-repo/-/merge_requests/8185',
       mergedAt: '2026-12-16T12:00:00Z',
-      repository: { nameWithOwner: 'gitlab-org/gl-repo', url: 'https://gitlab.com/gitlab-org/gl-repo' },
+      repository: {
+        nameWithOwner: 'gitlab-org/gl-repo',
+        url: 'https://gitlab.com/gitlab-org/gl-repo',
+        avatarUrl: 'https://gitlab.com/uploads/-/system/project/avatar/1/logo.png',
+      },
       mergeCommit: {
         abbreviatedOid: 'e04789d',
         commitUrl: 'https://gitlab.com/gitlab-org/gl-repo/-/commit/e04789d',
@@ -83,7 +93,11 @@ test('mixed GitHub PRs, GitLab MRs, and contributor banners render properly', ()
       title: 'Fix yaml',
       url: 'https://github.com/org/gh-repo/pull/19911',
       mergedAt: '2026-12-15T12:00:00Z',
-      repository: { nameWithOwner: 'org/gh-repo', url: 'https://github.com/org/gh-repo' },
+      repository: {
+        nameWithOwner: 'org/gh-repo',
+        url: 'https://github.com/org/gh-repo',
+        owner: { __typename: 'Organization', avatarUrl: 'https://avatars.githubusercontent.com/u/1?s=40&v=4' },
+      },
       mergeCommit: {
         abbreviatedOid: '943be8e',
         commitUrl: 'https://github.com/org/gh-repo/commit/943be8e',
@@ -94,16 +108,79 @@ test('mixed GitHub PRs, GitLab MRs, and contributor banners render properly', ()
   const reposSection = buildReposSection({ repos, truncated: false }, config).content;
   assert.match(reposSection, /\*\*2 repositories\*\* · \*\*3 merged PRs\/MRs\*\* · \*\*4 commits\*\* across \*\*2 platforms\*\* \(GitHub & GitLab\)/);
   assert.match(reposSection, /<table width="100%">/);
-  assert.match(reposSection, /<th align="left" width="440">Repository<\/th><th align="right" width="120">Stars<\/th><th align="right" width="160">Merged PRs\/MRs<\/th><th align="right" width="120">Commits<\/th>/);
+  assert.match(reposSection, /<th align="center" width="40"><\/th><th align="left" width="400">Repository<\/th><th align="right" width="120">⭐ Stars<\/th><th align="right" width="160">Merged PRs\/MRs<\/th><th align="right" width="120">Commits<\/th>/);
+  assert.match(reposSection, /<td align="center"><img src="https:\/\/avatars\.githubusercontent\.com\/u\/1\?s=40&amp;v=4" width="20" height="20" alt=""><\/td>/);
+  assert.match(reposSection, /<td align="right">15\.4k<\/td>/);
+  assert.match(reposSection, /<td align="right">400<\/td>/);
   assert.match(reposSection, /<a href="https:\/\/gitlab\.com\/gitlab-org\/gl-repo"><code>gitlab-org\/gl-repo<\/code><\/a> \(GitLab\)/);
   assert.match(reposSection, /\/-\/commits\/main\?author=alice-gl/);
 
   const prsSection = buildPrsSection({ prs, totalPrs: 2, uniqueRepos: 2, truncated: false }, config).content;
   assert.match(prsSection, /\*\*2 merged PRs\/MRs\*\* across \*\*2 repositories\*\* \(GitHub & GitLab\)/);
-  assert.match(prsSection, /<th align="left" width="240">Repository<\/th><th align="left" width="510">PR \/ MR<\/th><th align="right" width="90">Commit<\/th>/);
+  assert.match(prsSection, /<th align="center" width="40"><\/th><th align="left" width="240">Repository<\/th><th align="left" width="470">PR \/ MR<\/th><th align="right" width="90">Commit<\/th>/);
+  assert.match(prsSection, /<td align="center"><img src="https:\/\/gitlab\.com\/uploads\/-\/system\/project\/avatar\/1\/logo\.png" width="20" height="20" alt=""><\/td>/);
+  assert.match(prsSection, /<td align="center"><img src="https:\/\/avatars\.githubusercontent\.com\/u\/1\?s=40&amp;v=4" width="20" height="20" alt=""><\/td>/);
   assert.doesNotMatch(prsSection, />Merged<\/th>/);
   assert.match(prsSection, />Fix runner race \(!8185\)<\/a>/);
   assert.match(prsSection, />Fix yaml \(#19911\)<\/a>/);
+
+  assert.equal(
+    resolveGitHubAvatarUrl({
+      owner: { __typename: 'Organization', avatarUrl: 'https://avatars.githubusercontent.com/u/1?s=40&v=4' },
+    }),
+    'https://avatars.githubusercontent.com/u/1?s=40&v=4',
+  );
+  assert.equal(
+    resolveGitHubAvatarUrl({
+      owner: { __typename: 'User', avatarUrl: 'https://avatars.githubusercontent.com/u/2?s=40&v=4' },
+    }),
+    null,
+  );
+  assert.equal(
+    resolveGitLabAvatarUrl({
+      avatar_url: null,
+      namespace: { kind: 'group', avatar_url: '/uploads/-/system/group/avatar/1/a.png' },
+    }),
+    'https://gitlab.com/uploads/-/system/group/avatar/1/a.png',
+  );
+  assert.equal(
+    resolveGitLabAvatarUrl({
+      avatar_url: null,
+      namespace: { kind: 'user', avatar_url: '/uploads/-/system/user/avatar/1/u.png' },
+    }),
+    null,
+  );
+  assert.equal(
+    resolveGitLabAvatarUrl({ avatar_url: 'https://gitlab.com/uploads/runner.png' }),
+    'https://gitlab.com/uploads/runner.png',
+  );
+  assert.equal(resolveGitLabAvatarUrl({}), null);
+
+  const sampleGitLabSvg = [
+    '<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200">',
+    '  <defs>',
+    '    <linearGradient id="gitlab-gradient"><stop offset="0%"/></linearGradient>',
+    '  </defs>',
+    '  <style>',
+    '    .background { fill: #FFFFFF; }',
+    '    @media (prefers-color-scheme: dark) {',
+    '      .background { fill: #18171c; }',
+    '    }',
+    '  </style>',
+    '  <rect class="background" width="840" height="200" rx="8"/>',
+    '  <rect width="840" height="5" fill="url(#gitlab-gradient)" rx="8" ry="0"/>',
+    '</svg>',
+  ].join('\n');
+  const lightGl = transformGitLabBannerSvg(sampleGitLabSvg, 'light');
+  const darkGl = transformGitLabBannerSvg(sampleGitLabSvg, 'dark');
+  assert.doesNotMatch(lightGl, /gitlab-gradient/);
+  assert.doesNotMatch(lightGl, /#18171c/);
+  assert.doesNotMatch(darkGl, /gitlab-gradient/);
+  assert.match(darkGl, /\.background \{ fill: #18171c; \}/);
+
+  const bannersLocal = buildBannersSection(config, { hasLocalGitLabBanner: true });
+  assert.match(bannersLocal, /gitlab-contributor-banner-dark\.svg/);
+  assert.match(bannersLocal, /gitlab-contributor-banner-light\.svg/);
 
   const banners = buildBannersSection(config);
   assert.match(banners, /github-contributor-banner-dark\.svg/);

@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { renderGitHubContributorBannerSvg } from './render-github-banner.mjs';
+import { formatCompactStars, renderGitHubContributorBannerSvg } from './render-github-banner.mjs';
 
 const GITHUB_API_URL = 'https://api.github.com/graphql';
 const BANNERS_START_MARKER = '<!-- OSS-BANNERS:START -->';
@@ -132,6 +132,10 @@ const QUERY = `
             url
             isPrivate
             stargazerCount
+            owner {
+              __typename
+              avatarUrl(size: 40)
+            }
           }
           mergeCommit {
             abbreviatedOid
@@ -324,6 +328,7 @@ async function fetchGitLabMergedOssPrs(config) {
     }
 
     const sha = mr.merge_commit_sha || mr.squash_commit_sha || mr.sha || null;
+    const avatarUrl = resolveGitLabAvatarUrl(project, config.gitlabBaseUrl);
     const normalizedPr = {
       platform: 'gitlab',
       number: mr.iid,
@@ -333,6 +338,7 @@ async function fetchGitLabMergedOssPrs(config) {
       repository: {
         nameWithOwner: project.path_with_namespace,
         url: project.web_url,
+        avatarUrl,
         isPrivate: false,
         stargazerCount: stars,
       },
@@ -354,12 +360,16 @@ async function fetchGitLabMergedOssPrs(config) {
     if (existing) {
       existing.prCount += 1;
       existing.stargazerCount = Math.max(existing.stargazerCount, stars);
+      if (!existing.avatarUrl && avatarUrl) {
+        existing.avatarUrl = avatarUrl;
+      }
     } else {
       repoMap.set(project.path_with_namespace, {
         id: project.id,
         platform: 'gitlab',
         nameWithOwner: project.path_with_namespace,
         url: project.web_url,
+        avatarUrl,
         defaultBranch: project.default_branch || 'main',
         stargazerCount: stars,
         prCount: 1,
@@ -375,6 +385,7 @@ async function fetchGitLabMergedOssPrs(config) {
       platform: 'gitlab',
       nameWithOwner: repo.nameWithOwner,
       url: repo.url,
+      avatarUrl: repo.avatarUrl,
       defaultBranch: repo.defaultBranch,
       stargazerCount: repo.stargazerCount,
       prCount: repo.prCount,
@@ -566,15 +577,20 @@ async function fetchMergedOssPrs(config) {
   const repoMap = new Map();
   for (const pr of githubPrs) {
     const key = pr.repository.nameWithOwner;
+    const avatarUrl = resolveGitHubAvatarUrl(pr.repository);
     const existing = repoMap.get(key);
     if (existing) {
       existing.prCount += 1;
       existing.stargazerCount = Math.max(existing.stargazerCount, pr.repository.stargazerCount ?? 0);
+      if (!existing.avatarUrl && avatarUrl) {
+        existing.avatarUrl = avatarUrl;
+      }
     } else {
       repoMap.set(key, {
         platform: 'github',
         nameWithOwner: key,
         url: pr.repository.url,
+        avatarUrl,
         stargazerCount: pr.repository.stargazerCount ?? 0,
         prCount: 1,
       });
@@ -635,6 +651,45 @@ async function fetchMergedOssPrs(config) {
     truncated,
     githubStats,
   };
+}
+
+function resolveGitHubAvatarUrl(repository) {
+  if (!repository) {
+    return null;
+  }
+  if (repository.avatarUrl) {
+    return repository.avatarUrl;
+  }
+  const owner = repository.owner;
+  if (!owner?.avatarUrl) {
+    return null;
+  }
+  // Skip personal user avatars/identicons; only show organization project icons
+  if (owner.__typename && owner.__typename !== 'Organization') {
+    return null;
+  }
+  return owner.avatarUrl;
+}
+
+function resolveGitLabAvatarUrl(project, baseUrl = 'https://gitlab.com') {
+  const namespaceAvatar =
+    project?.namespace?.kind === 'user' ? null : project?.namespace?.avatar_url || null;
+  const raw = project?.avatar_url || namespaceAvatar;
+  if (!raw) {
+    return null;
+  }
+  try {
+    return new URL(raw, `${baseUrl.replace(/\/+$/, '')}/`).href;
+  } catch {
+    return null;
+  }
+}
+
+function renderAvatarCell(avatarUrl) {
+  if (!avatarUrl) {
+    return '';
+  }
+  return `<img src="${escapeHtml(avatarUrl)}" width="20" height="20" alt="">`;
 }
 
 function escapeHtml(text) {
@@ -700,9 +755,10 @@ function renderReposTable(repos, config, hasGitLab = repos.some((repo) => repo.p
 
   const rows = repos.map((repo) => {
     const isGitLab = repo.platform === 'gitlab';
+    const avatarCell = renderAvatarCell(repo.avatarUrl);
     const repoLink = `<a href="${escapeHtml(repo.url)}"><code>${escapeHtml(repo.nameWithOwner)}</code></a>`;
     const repoCell = isGitLab ? `${repoLink} (GitLab)` : repoLink;
-    const starsCell = numberFormatter.format(repo.stargazerCount);
+    const starsCell = formatCompactStars(repo.stargazerCount);
     const mergedPrsUrl = isGitLab
       ? `${repo.url}/-/merge_requests?scope=all&state=merged&author_username=${encodedGitLabUser}`
       : `${repo.url}/pulls?q=is%3Apr+is%3Amerged+author%3A${encodedUser}${sincePullsQualifier}`;
@@ -719,14 +775,14 @@ function renderReposTable(repos, config, hasGitLab = repos.some((repo) => repo.p
     }
     const commitsCell = `<a href="${escapeHtml(commitsUrl)}">${numberFormatter.format(repo.commitCount)}</a>`;
 
-    return `    <tr><td>${repoCell}</td><td align="right">${starsCell}</td><td align="right">${mergedPrsCell}</td><td align="right">${commitsCell}</td></tr>`;
+    return `    <tr><td align="center">${avatarCell}</td><td>${repoCell}</td><td align="right">${starsCell}</td><td align="right">${mergedPrsCell}</td><td align="right">${commitsCell}</td></tr>`;
   });
 
   // Explicit pixel widths (sum = 840, matching banners) keep GitHub's display:block tables full-width and aligned
   return [
     '<table width="100%">',
     '  <thead>',
-    `    <tr><th align="left" width="440">Repository</th><th align="right" width="120">Stars</th><th align="right" width="160">${hasGitLab ? 'Merged PRs/MRs' : 'Merged PRs'}</th><th align="right" width="120">Commits</th></tr>`,
+    `    <tr><th align="center" width="40"></th><th align="left" width="400">Repository</th><th align="right" width="120">⭐ Stars</th><th align="right" width="160">${hasGitLab ? 'Merged PRs/MRs' : 'Merged PRs'}</th><th align="right" width="120">Commits</th></tr>`,
     '  </thead>',
     '  <tbody>',
     ...rows,
@@ -737,19 +793,24 @@ function renderReposTable(repos, config, hasGitLab = repos.some((repo) => repo.p
 
 function renderPrsTable(prs, hasGitLab = prs.some((pr) => pr.platform === 'gitlab')) {
   const rows = prs.map((pr) => {
+    const avatarUrl =
+      pr.platform === 'gitlab'
+        ? pr.repository.avatarUrl ?? null
+        : resolveGitHubAvatarUrl(pr.repository);
+    const avatarCell = renderAvatarCell(avatarUrl);
     const repoCell = `<a href="${escapeHtml(pr.repository.url)}"><code>${escapeHtml(pr.repository.nameWithOwner)}</code></a>`;
     const title = formatPrTitle(pr.title);
     const refPrefix = pr.platform === 'gitlab' ? '!' : '#';
     const prCell = `<a href="${escapeHtml(pr.url)}">${title} (${refPrefix}${pr.number})</a>`;
     const commitCell = formatCommitCell(pr);
 
-    return `    <tr><td>${repoCell}</td><td>${prCell}</td><td align="right">${commitCell}</td></tr>`;
+    return `    <tr><td align="center">${avatarCell}</td><td>${repoCell}</td><td>${prCell}</td><td align="right">${commitCell}</td></tr>`;
   });
 
   return [
     '<table width="100%">',
     '  <thead>',
-    `    <tr><th align="left" width="240">Repository</th><th align="left" width="510">${hasGitLab ? 'PR / MR' : 'Pull Request'}</th><th align="right" width="90">Commit</th></tr>`,
+    `    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">${hasGitLab ? 'PR / MR' : 'Pull Request'}</th><th align="right" width="90">Commit</th></tr>`,
     '  </thead>',
     '  <tbody>',
     ...rows,
@@ -1006,7 +1067,75 @@ function replaceMarkerSection(content, startMarker, endMarker, section, filePath
   return `${before}${eol}${normalizedSection}${eol}${after}`;
 }
 
-function buildBannersSection(config) {
+function transformGitLabBannerSvg(svg, theme) {
+  let next = svg
+    .replace(/\s*<linearGradient\b[^>]*id="gitlab-gradient"[^>]*>[\s\S]*?<\/linearGradient>\s*/g, '\n')
+    .replace(/\s*<rect\b[^>]*fill="url\(#gitlab-gradient\)"[^>]*\/>\s*/g, '\n');
+
+  const darkMediaRegex = /@media\s*\(\s*prefers-color-scheme:\s*dark\s*\)\s*\{([\s\S]*?)\n\s*\}/;
+  if (theme === 'dark') {
+    next = next.replace(darkMediaRegex, (_match, inner) => inner.trim());
+  } else if (theme === 'light') {
+    next = next.replace(darkMediaRegex, '');
+  }
+
+  return next.endsWith('\n') ? next : `${next}\n`;
+}
+
+function normalizeGitLabBannerForCompare(svg) {
+  return svg.replace(/Updated\s+[A-Za-z]+\s+\d{1,2},\s+\d{4}/g, 'Updated DATE');
+}
+
+async function syncGitLabBannerSvgs(config) {
+  const written = [];
+  if (!config.gitlabUsername || config.gitlabBaseUrl !== 'https://gitlab.com') {
+    return { written, hasLocal: false };
+  }
+
+  const lightPath = path.join(config.assetsDir, 'gitlab-contributor-banner-light.svg');
+  const darkPath = path.join(config.assetsDir, 'gitlab-contributor-banner-dark.svg');
+  const encodedGitLabUser = encodeURIComponent(config.gitlabUsername);
+  const bannerUrl = `https://contributors.gitlab.com/users/${encodedGitLabUser}/banner.svg`;
+
+  try {
+    const response = await fetch(bannerUrl, {
+      headers: {
+        Accept: 'image/svg+xml, */*',
+        'User-Agent': `${config.username}-profile-readme-updater`,
+      },
+    });
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+    const rawSvg = await response.text();
+    if (!rawSvg.includes('<svg')) {
+      throw new Error('Unexpected non-SVG response');
+    }
+
+    fs.mkdirSync(config.assetsDir, { recursive: true });
+    for (const [theme, filePath] of [
+      ['light', lightPath],
+      ['dark', darkPath],
+    ]) {
+      const transformed = transformGitLabBannerSvg(rawSvg, theme);
+      const existing = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8') : null;
+      const changed =
+        !existing ||
+        normalizeGitLabBannerForCompare(transformed) !== normalizeGitLabBannerForCompare(existing);
+      if (changed) {
+        fs.writeFileSync(filePath, transformed, 'utf8');
+        written.push(filePath);
+      }
+    }
+
+    return { written, hasLocal: true };
+  } catch (error) {
+    console.warn(`Warning: failed to fetch GitLab contributor banner (${error.message}); using fallback.`);
+    return { written, hasLocal: fs.existsSync(lightPath) && fs.existsSync(darkPath) };
+  }
+}
+
+function buildBannersSection(config, { hasLocalGitLabBanner = false } = {}) {
   const blocks = [];
   const relAssets = toPosixRelative(config.readmePath, config.assetsDir);
   const prefix = relAssets ? `${relAssets}/` : '';
@@ -1025,13 +1154,27 @@ function buildBannersSection(config) {
 
   if (config.gitlabUsername && config.gitlabBaseUrl === 'https://gitlab.com') {
     const encodedGitLabUser = encodeURIComponent(config.gitlabUsername);
-    blocks.push(
-      [
-        `<a href="https://contributors.gitlab.com/users/${encodedGitLabUser}">`,
-        `  <img alt="GitLab Contributor Stats for @${config.gitlabUsername}" src="https://contributors.gitlab.com/users/${encodedGitLabUser}/banner.svg">`,
-        '</a>',
-      ].join('\n'),
-    );
+    if (hasLocalGitLabBanner) {
+      blocks.push(
+        [
+          `<a href="https://contributors.gitlab.com/users/${encodedGitLabUser}">`,
+          '  <picture>',
+          `    <source media="(prefers-color-scheme: dark)" srcset="${prefix}gitlab-contributor-banner-dark.svg">`,
+          `    <source media="(prefers-color-scheme: light)" srcset="${prefix}gitlab-contributor-banner-light.svg">`,
+          `    <img alt="GitLab Contributor Stats for @${config.gitlabUsername}" src="${prefix}gitlab-contributor-banner-light.svg">`,
+          '  </picture>',
+          '</a>',
+        ].join('\n'),
+      );
+    } else {
+      blocks.push(
+        [
+          `<a href="https://contributors.gitlab.com/users/${encodedGitLabUser}">`,
+          `  <img alt="GitLab Contributor Stats for @${config.gitlabUsername}" src="https://contributors.gitlab.com/users/${encodedGitLabUser}/banner.svg">`,
+          '</a>',
+        ].join('\n'),
+      );
+    }
   }
 
   return blocks.join('\n\n');
@@ -1082,7 +1225,11 @@ async function main() {
 
   const stats = await fetchMergedOssPrs(config);
   const updatedBanners = writeBannerSvgs(stats.githubStats, config);
-  const bannersSection = buildBannersSection(config);
+  const gitlabBanner = await syncGitLabBannerSvgs(config);
+  updatedBanners.push(...gitlabBanner.written);
+  const bannersSection = buildBannersSection(config, {
+    hasLocalGitLabBanner: gitlabBanner.hasLocal,
+  });
   const reposResult = buildReposSection(stats, config);
   const prsResult = buildPrsSection(stats, config);
   const currentReadme = fs.readFileSync(config.readmePath, 'utf8');
@@ -1147,6 +1294,9 @@ export {
   fetchOpenOssPrCount,
   loadConfig,
   parseMergedSince,
+  resolveGitHubAvatarUrl,
+  resolveGitLabAvatarUrl,
+  transformGitLabBannerSvg,
   updateReadme,
 };
 
