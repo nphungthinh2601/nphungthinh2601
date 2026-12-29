@@ -52,20 +52,20 @@
 ## 🔭 Contributed Repositories
 
 <!-- OSS-REPOS:START -->
-**15 repositories** · **274 merged PRs/MRs** · **318 commits** across **2 platforms** (GitHub & GitLab)
+**15 repositories** · **294 merged PRs/MRs** · **338 commits** across **2 platforms** (GitHub & GitLab)
 
 <table width="100%">
   <thead>
     <tr><th align="center" width="40"></th><th align="left" width="400">Repository</th><th align="right" width="120">⭐ Stars</th><th align="right" width="160">Merged PRs/MRs</th><th align="right" width="120">Commits</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center"></td><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td align="right">124.0k</td><td align="right"><a href="https://github.com/2dust/v2rayN/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">17</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commits?author=nphungthinh2601&amp;since=2026-01-01">17</a></td></tr>
+    <tr><td align="center"></td><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td align="right">124.1k</td><td align="right"><a href="https://github.com/2dust/v2rayN/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">17</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commits?author=nphungthinh2601&amp;since=2026-01-01">17</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/50749515?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td align="right">41.5k</td><td align="right"><a href="https://github.com/nushell/nushell/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">14</a></td><td align="right"><a href="https://github.com/nushell/nushell/commits?author=nphungthinh2601&amp;since=2026-01-01">14</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td align="right">15.4k</td><td align="right"><a href="https://github.com/duplicati/duplicati/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">80</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&amp;since=2026-01-01">111</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/6154722?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/microsoft/garnet"><code>microsoft/garnet</code></a></td><td align="right">12.1k</td><td align="right"><a href="https://github.com/microsoft/garnet/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">4</a></td><td align="right"><a href="https://github.com/microsoft/garnet/commits?author=nphungthinh2601&amp;since=2026-01-01">4</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/80390616?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/spectreconsole/spectre.console"><code>spectreconsole/spectre.console</code></a></td><td align="right">11.8k</td><td align="right"><a href="https://github.com/spectreconsole/spectre.console/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/spectreconsole/spectre.console/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/79755064?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td align="right">10.7k</td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">9</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commits?author=nphungthinh2601&amp;since=2026-01-01">9</a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td align="right">10.1k</td><td align="right"><a href="https://github.com/Humanizr/Humanizer/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">123</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commits?author=nphungthinh2601&amp;since=2026-01-01">123</a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td align="right">10.1k</td><td align="right"><a href="https://github.com/Humanizr/Humanizer/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">143</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commits?author=nphungthinh2601&amp;since=2026-01-01">143</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/10828168?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/AngleSharp/AngleSharp"><code>AngleSharp/AngleSharp</code></a></td><td align="right">5.6k</td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/AngleSharp/AngleSharp/commits?author=nphungthinh2601&amp;since=2026-01-01">16</a></td></tr>
     <tr><td align="center"></td><td><a href="https://github.com/xoofx/markdig"><code>xoofx/markdig</code></a></td><td align="right">5.4k</td><td align="right"><a href="https://github.com/xoofx/markdig/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/xoofx/markdig/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/12685221?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/neo-project/neo"><code>neo-project/neo</code></a></td><td align="right">3.5k</td><td align="right"><a href="https://github.com/neo-project/neo/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">1</a></td><td align="right"><a href="https://github.com/neo-project/neo/commits?author=nphungthinh2601&amp;since=2026-01-01">1</a></td></tr>
@@ -80,7 +80,7 @@
     <tr><th align="center" width="40"></th><th align="left" width="400">Repository</th><th align="right" width="120">⭐ Stars</th><th align="right" width="160">Merged PRs/MRs</th><th align="right" width="120">Commits</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center"><img src="https://gitlab.com/uploads/-/system/project/avatar/250833/runner.png?v=1798502995" width="20" height="20" alt=""></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a> (GitLab)</td><td align="right">2.6k</td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests?scope=all&amp;state=merged&amp;author_username=nphungthinh2601">3</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commits/main?author=nphungthinh2601">3</a></td></tr>
+    <tr><td align="center"><img src="https://gitlab.com/uploads/-/system/project/avatar/250833/runner.png?v=1798581605" width="20" height="20" alt=""></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a> (GitLab)</td><td align="right">2.6k</td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests?scope=all&amp;state=merged&amp;author_username=nphungthinh2601">3</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commits/main?author=nphungthinh2601">3</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/9598363?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/OPCFoundation/UA-.NETStandard"><code>OPCFoundation/UA-.NETStandard</code></a></td><td align="right">2.5k</td><td align="right"><a href="https://github.com/OPCFoundation/UA-.NETStandard/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">5</a></td><td align="right"><a href="https://github.com/OPCFoundation/UA-.NETStandard/commits?author=nphungthinh2601&amp;since=2026-01-01">5</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/43478154?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/NethermindEth/nethermind"><code>NethermindEth/nethermind</code></a></td><td align="right">1.6k</td><td align="right"><a href="https://github.com/NethermindEth/nethermind/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">2</a></td><td align="right"><a href="https://github.com/NethermindEth/nethermind/commits?author=nphungthinh2601&amp;since=2026-01-01">2</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/12685221?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/neo-project/neo-vm"><code>neo-project/neo-vm</code></a></td><td align="right">199</td><td align="right"><a href="https://github.com/neo-project/neo-vm/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">1</a></td><td align="right"><a href="https://github.com/neo-project/neo-vm/commits?author=nphungthinh2601&amp;since=2026-01-01">1</a></td></tr>
@@ -94,7 +94,49 @@
 ## 🚀 Open Source Contributions
 
 <!-- OSS-PRS:START -->
-**274 merged PRs/MRs** across **15 repositories** (GitHub & GitLab) *(showing 100 most recent)*
+**294 merged PRs/MRs** across **15 repositories** (GitHub & GitLab) *(showing 100 most recent)*
+
+<table width="100%">
+  <thead>
+    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">PR / MR</th><th align="right" width="90">Commit</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2209">fix: use the plural category for byte units after 0 and fractions (#2209)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/7d890373a0554cb24430bd5296a350da21851360"><code>7d89037</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2201">fix(ro): leave out &quot;de&quot; after zero (#2201)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/626c0a1bfeeb61e898968b7a7ae575453a99cf05"><code>626c0a1</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2203">fix(ro): use the Romanian names of data units (#2203)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/241317e35b8c13362aebe9035af62d5bcf9333f7"><code>241317e</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2196">fix(ar): use the counted noun forms after ten and for weeks (#2196)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/3f0a155a1a293a8a59060fbcbb6fae4dcecd6e05"><code>3f0a155</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2199">fix: parse the negative sizes that ByteSize.ToString writes (#2199)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/37965be08a6571c62036431c67717955b3e7adcc"><code>37965be</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2198">fix(fil): link number words to the time unit (#2198)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/3da7f95df85fd47d4b0df15e37251baba328abc0"><code>3da7f95</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2202">fix: use the localized names of petabytes and IEC units (#2202)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/fecd29e64a34d6b3914eaa00ae189fdeb2a4537a"><code>fecd29e</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2206">fix: read abbreviated headings in the culture that ToHeading writes (#2206)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/29389c5269a8f6c8e1f5de05d4b1859c9a9ce1b0"><code>29389c5</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2207">docs: state that the date converters ignore the grammatical case (#2207)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/fbdf19edfc8435118dc51f5f9cf68f7fd2a8eae0"><code>fbdf19e</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2205">fix: list a named flag combination without its parts (#2205)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/7c931caefbaf3e818220dc82b30873476f3c4fe5"><code>7c931ca</code></a></td></tr>
+  </tbody>
+</table>
+
+<details>
+<summary>Show 10 more PRs/MRs (11–20 of 294)</summary>
+
+<table width="100%">
+  <thead>
+    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">PR / MR</th><th align="right" width="90">Commit</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2200">fix(fi): use the nominative of data units after one (#2200)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/fd63a19e218eda92ea3ec78a52f2aa77517cfa77"><code>fd63a19</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2204">fix(cs,sk,pl): use the counted forms of bit (#2204)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/849b350f45384e050732c639829fdf2e91417e6b"><code>849b350</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2195">fix: split words with combining marks in Underscore and Kebaberize (#2195)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/54e2f0b7609ed369a0b18f0c7f87cf7521941ac5"><code>54e2f0b</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2197">fix: accept the hyphen as a negative sign in ByteSize parsing (#2197)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/0f8b0c928be792e26ea936910caeb1d58d950820"><code>0f8b0c9</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2192">fix: match the ToQuantity noun to the formatted number (#2192)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/eaa104895ab6dd87557980cc049f8e754e7f22fc"><code>eaa1048</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2194">fix(analyzers): report alias and static usings of old namespaces (#2194)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/bc1ab07914432cc8fd94f42619a2376046d57103"><code>bc1ab07</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2193">fix(mt): use the counted noun forms after ten (#2193)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/49f1912da32dc617ff4c721a9b1ab5eadba08b43"><code>49f1912</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2191">fix(lb): use Luxembourgish symbols for week, month and year (#2191)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/187f76985b8d0fadc244f6f717404d31e84cc3b5"><code>187f769</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2190">fix(fil): link the teens to the scale word (#2190)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/d35d87a32e2f04c4a688b2d55ba6805a0a4ae6e3"><code>d35d87a</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2189">fix(hu): use mp as the symbol for seconds (#2189)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/eabc805b850f695ee6cb592e3f5d4096a7be8a8b"><code>eabc805</code></a></td></tr>
+  </tbody>
+</table>
+
+<details>
+<summary>Show 10 more PRs/MRs (21–30 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -115,7 +157,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (11–20 of 274)</summary>
+<summary>Show 10 more PRs/MRs (31–40 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -136,7 +178,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (21–30 of 274)</summary>
+<summary>Show 10 more PRs/MRs (41–50 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -157,7 +199,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (31–40 of 274)</summary>
+<summary>Show 10 more PRs/MRs (51–60 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -178,7 +220,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (41–50 of 274)</summary>
+<summary>Show 10 more PRs/MRs (61–70 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -199,7 +241,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (51–60 of 274)</summary>
+<summary>Show 10 more PRs/MRs (71–80 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -220,7 +262,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (61–70 of 274)</summary>
+<summary>Show 10 more PRs/MRs (81–90 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -241,7 +283,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (71–80 of 274)</summary>
+<summary>Show 10 more PRs/MRs (91–100 of 294)</summary>
 
 <table width="100%">
   <thead>
@@ -261,48 +303,6 @@
   </tbody>
 </table>
 
-<details>
-<summary>Show 10 more PRs/MRs (81–90 of 274)</summary>
-
-<table width="100%">
-  <thead>
-    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">PR / MR</th><th align="right" width="90">Commit</th></tr>
-  </thead>
-  <tbody>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2144">fix(mr): use the right noun form in relative dates (#2144)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/5bc13763bcfb277f847ebd497c97dba438baba96"><code>5bc1376</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2134">fix(humanize): keep letters and digits of every script (#2134)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/7bcbe284a7dfb484d9ce7eaf7eee7c7baef7f006"><code>7bcbe28</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2146">fix(nn): use Nynorsk phrases for dates and durations (#2146)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/2e8667e360e228f9a0f29690be79b5adf48bc1d1"><code>2e8667e</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8586">fix(scheduler): count months in the timezone of the schedule (#8586)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/563f85d8f19dac17ee7d308a21711bd3df6fc664"><code>563f85d</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8582">fix(restore): open each volume with its own compression module (#8582)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/83570a8a43dd37550cdbe3acd6a540843d573b9f"><code>83570a8</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8580">fix(box,gdrive): report a missing source folder (#8580)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/6ca5e5a483621c259c5d218197479498098cbf15"><code>6ca5e5a</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2141">fix(sl): use the dual and paucal for weeks in relative dates (#2141)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/b24f4fc1b558983fb13a835e5adb55ca523c3d1c"><code>b24f4fc</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2140">fix(bytes): don't add an English s to translated unit names (#2140)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/5af4298ded77ed913ac307df63eeaa1c87a952fb"><code>5af4298</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2139">fix(hr,bs): use the singular form after 21, 31 and 101 (#2139)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/975290304019e97104049931f0203e99ea9c330d"><code>9752903</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2136">fix(uk): use the genitive plural for byte units after 0 and 5 (#2136)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/a00da6cb207e18cb29e4c06979351a30bfbca374"><code>a00da6c</code></a></td></tr>
-  </tbody>
-</table>
-
-<details>
-<summary>Show 10 more PRs/MRs (91–100 of 274)</summary>
-
-<table width="100%">
-  <thead>
-    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">PR / MR</th><th align="right" width="90">Commit</th></tr>
-  </thead>
-  <tbody>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2149">fix(ta): use the right noun form in relative dates (#2149)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/441b0f3360a07d8479a3001ca6c12a554aa96e77"><code>441b0f3</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2148">fix(inflector): keep the s of corpus, genus, tennis and similar nouns (#2148)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/2834420bc9e81141eab9aeaec93cc87a54717721"><code>2834420</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2138">fix(cy): use the right form of year, day and minute after a number (#2138)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/8d286880851d2aa5c1e0921f7dd6ef91b46a8183"><code>8d28688</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2137">fix(ku): don't add an English s to byte unit names (#2137)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/1b2ecb222477b4b60492f91d2f21eecb782dc61a"><code>1b2ecb2</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2135">fix(titlecase): keep acronyms with 's or digits (#2135)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/f2ef16381fef918a4e6f37de386f31fd7d53ea62"><code>f2ef163</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2133">fix(mt): correct the spelling of sigħat (#2133)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/136d887deea1dd7c014cbdf08cb5565a73de7e0f"><code>136d887</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2126">fix(inflector): keep plurals such as taxis and phobias (#2126)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/7e3b52bf0506434672bcef136f7c9a499d2167a7"><code>7e3b52b</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2131">fix(ru): decline byte unit names after 2, 3 and 4 (#2131)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/4d65c8f79a1ddee0fe85582b654627332f6c2fb0"><code>4d65c8f</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2127">fix(inflector): singularize only Latin nouns from -a to -um (#2127)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/ac992916db4281c9a4be92476a5ca622b5bf52fb"><code>ac99291</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/15205373?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/Humanizr/Humanizer"><code>Humanizr/Humanizer</code></a></td><td><a href="https://github.com/Humanizr/Humanizer/pull/2128">fix(sr): use the singular form after 21, 31 and 101 (#2128)</a></td><td align="right"><a href="https://github.com/Humanizr/Humanizer/commit/c29c138e1673425c18ffe8d43dbf95a3e61f2322"><code>c29c138</code></a></td></tr>
-  </tbody>
-</table>
-
 </details>
 
 </details>
@@ -321,5 +321,5 @@
 
 </details>
 
-[View all 274 merged PRs/MRs →](CONTRIBUTIONS.md#merged-pull-requests)
+[View all 294 merged PRs/MRs →](CONTRIBUTIONS.md#merged-pull-requests)
 <!-- OSS-PRS:END -->
