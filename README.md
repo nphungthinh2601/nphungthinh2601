@@ -52,16 +52,16 @@
 ## 🔭 Contributed Repositories
 
 <!-- OSS-REPOS:START -->
-**15 repositories** · **300 merged PRs/MRs** · **346 commits** across **2 platforms** (GitHub & GitLab)
+**15 repositories** · **310 merged PRs/MRs** · **360 commits** across **2 platforms** (GitHub & GitLab)
 
 <table width="100%">
   <thead>
     <tr><th align="center" width="40"></th><th align="left" width="400">Repository</th><th align="right" width="120">⭐ Stars</th><th align="right" width="160">Merged PRs/MRs</th><th align="right" width="120">Commits</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center"></td><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td align="right">124.2k</td><td align="right"><a href="https://github.com/2dust/v2rayN/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">17</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commits?author=nphungthinh2601&amp;since=2026-01-01">17</a></td></tr>
+    <tr><td align="center"></td><td><a href="https://github.com/2dust/v2rayN"><code>2dust/v2rayN</code></a></td><td align="right">124.3k</td><td align="right"><a href="https://github.com/2dust/v2rayN/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">17</a></td><td align="right"><a href="https://github.com/2dust/v2rayN/commits?author=nphungthinh2601&amp;since=2026-01-01">17</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/50749515?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/nushell/nushell"><code>nushell/nushell</code></a></td><td align="right">41.5k</td><td align="right"><a href="https://github.com/nushell/nushell/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">14</a></td><td align="right"><a href="https://github.com/nushell/nushell/commits?author=nphungthinh2601&amp;since=2026-01-01">14</a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td align="right">15.4k</td><td align="right"><a href="https://github.com/duplicati/duplicati/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">86</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&amp;since=2026-01-01">119</a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td align="right">15.4k</td><td align="right"><a href="https://github.com/duplicati/duplicati/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">96</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commits?author=nphungthinh2601&amp;since=2026-01-01">133</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/6154722?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/microsoft/garnet"><code>microsoft/garnet</code></a></td><td align="right">12.2k</td><td align="right"><a href="https://github.com/microsoft/garnet/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">4</a></td><td align="right"><a href="https://github.com/microsoft/garnet/commits?author=nphungthinh2601&amp;since=2026-01-01">4</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/80390616?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/spectreconsole/spectre.console"><code>spectreconsole/spectre.console</code></a></td><td align="right">11.8k</td><td align="right"><a href="https://github.com/spectreconsole/spectre.console/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">3</a></td><td align="right"><a href="https://github.com/spectreconsole/spectre.console/commits?author=nphungthinh2601&amp;since=2026-01-01">3</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/79755064?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/MudBlazor/MudBlazor"><code>MudBlazor/MudBlazor</code></a></td><td align="right">10.7k</td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">9</a></td><td align="right"><a href="https://github.com/MudBlazor/MudBlazor/commits?author=nphungthinh2601&amp;since=2026-01-01">9</a></td></tr>
@@ -80,7 +80,7 @@
     <tr><th align="center" width="40"></th><th align="left" width="400">Repository</th><th align="right" width="120">⭐ Stars</th><th align="right" width="160">Merged PRs/MRs</th><th align="right" width="120">Commits</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center"><img src="https://gitlab.com/uploads/-/system/project/avatar/250833/runner.png?v=1798717843" width="20" height="20" alt=""></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a> (GitLab)</td><td align="right">2.6k</td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests?scope=all&amp;state=merged&amp;author_username=nphungthinh2601">3</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commits/main?author=nphungthinh2601">3</a></td></tr>
+    <tr><td align="center"><img src="https://gitlab.com/uploads/-/system/project/avatar/250833/runner.png?v=1798807352" width="20" height="20" alt=""></td><td><a href="https://gitlab.com/gitlab-org/gitlab-runner"><code>gitlab-org/gitlab-runner</code></a> (GitLab)</td><td align="right">2.6k</td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests?scope=all&amp;state=merged&amp;author_username=nphungthinh2601">3</a></td><td align="right"><a href="https://gitlab.com/gitlab-org/gitlab-runner/-/commits/main?author=nphungthinh2601">3</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/9598363?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/OPCFoundation/UA-.NETStandard"><code>OPCFoundation/UA-.NETStandard</code></a></td><td align="right">2.5k</td><td align="right"><a href="https://github.com/OPCFoundation/UA-.NETStandard/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">5</a></td><td align="right"><a href="https://github.com/OPCFoundation/UA-.NETStandard/commits?author=nphungthinh2601&amp;since=2026-01-01">5</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/43478154?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/NethermindEth/nethermind"><code>NethermindEth/nethermind</code></a></td><td align="right">1.6k</td><td align="right"><a href="https://github.com/NethermindEth/nethermind/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">2</a></td><td align="right"><a href="https://github.com/NethermindEth/nethermind/commits?author=nphungthinh2601&amp;since=2026-01-01">2</a></td></tr>
     <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/12685221?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/neo-project/neo-vm"><code>neo-project/neo-vm</code></a></td><td align="right">199</td><td align="right"><a href="https://github.com/neo-project/neo-vm/pulls?q=is%3Apr+is%3Amerged+author%3Anphungthinh2601+merged%3A%3E%3D2026-01-01">1</a></td><td align="right"><a href="https://github.com/neo-project/neo-vm/commits?author=nphungthinh2601&amp;since=2026-01-01">1</a></td></tr>
@@ -94,7 +94,28 @@
 ## 🚀 Open Source Contributions
 
 <!-- OSS-PRS:START -->
-**300 merged PRs/MRs** across **15 repositories** (GitHub & GitLab) *(showing 100 most recent)*
+**310 merged PRs/MRs** across **15 repositories** (GitHub & GitLab) *(showing 100 most recent)*
+
+<table width="100%">
+  <thead>
+    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">PR / MR</th><th align="right" width="90">Commit</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8710">fix(purge): do not remove the replacement metadata before it is used (#8710)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/4112b6ebd6f28879b24e433573cf340aba2e1e10"><code>4112b6e</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8708">fix(purge): run after a backup whose filelist was not uploaded (#8708)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/3b47bc8cc72a97153f7155dd30984f6d1593ced2"><code>3b47bc8</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8718">fix(google-drive): restore all files with the same name and size in a folder (#8718)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/c72c5d87cec0c422026ad4c66daeac840bbae3e3"><code>c72c5d8</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8706">fix(google-drive): keep the current content of a file when its revisions ar… (#8706)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/de873c0764a9a9ed150089a5570d2d99f205e803"><code>de873c0</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8705">fix(google-calendar): restore the changed and cancelled occurrences of a se… (#8705)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/35764f4ba346b9ec8956455e3b774cf22f40e9fc"><code>35764f4</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8704">fix(google-calendar): keep the whole series when an occurrence was changed (#8704)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/b910972f9a560db1033866adb80b5d44b09f0c21"><code>b910972</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8691">fix(diskimage): read all of an ext partition that is used for a RAID (#8691)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/e20440c5620442d9f53449ca2687a4468a33992b"><code>e20440c</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8687">fix(sync): handle a file that was replaced by a folder (#8687)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/e605d2070796ce14d7a32018f9c7cbc3298eec9f"><code>e605d20</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8685">fix(raid): read from the other destinations when one cannot be created (#8685)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/bf2e2769c6db78eec17836d6a0b64733914bcac3"><code>bf2e276</code></a></td></tr>
+    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8684">fix(recreate): do not repeat a version after an interrupted recreate (#8684)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/3d7f74e00a867163976ae538e77716d958cae4d4"><code>3d7f74e</code></a></td></tr>
+  </tbody>
+</table>
+
+<details>
+<summary>Show 10 more PRs/MRs (11–20 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -115,7 +136,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (11–20 of 300)</summary>
+<summary>Show 10 more PRs/MRs (21–30 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -136,7 +157,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (21–30 of 300)</summary>
+<summary>Show 10 more PRs/MRs (31–40 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -157,7 +178,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (31–40 of 300)</summary>
+<summary>Show 10 more PRs/MRs (41–50 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -178,7 +199,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (41–50 of 300)</summary>
+<summary>Show 10 more PRs/MRs (51–60 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -199,7 +220,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (51–60 of 300)</summary>
+<summary>Show 10 more PRs/MRs (61–70 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -220,7 +241,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (61–70 of 300)</summary>
+<summary>Show 10 more PRs/MRs (71–80 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -241,7 +262,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (71–80 of 300)</summary>
+<summary>Show 10 more PRs/MRs (81–90 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -262,7 +283,7 @@
 </table>
 
 <details>
-<summary>Show 10 more PRs/MRs (81–90 of 300)</summary>
+<summary>Show 10 more PRs/MRs (91–100 of 310)</summary>
 
 <table width="100%">
   <thead>
@@ -282,27 +303,6 @@
   </tbody>
 </table>
 
-<details>
-<summary>Show 10 more PRs/MRs (91–100 of 300)</summary>
-
-<table width="100%">
-  <thead>
-    <tr><th align="center" width="40"></th><th align="left" width="240">Repository</th><th align="left" width="470">PR / MR</th><th align="right" width="90">Commit</th></tr>
-  </thead>
-  <tbody>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8617">fix(secretprovider): accept messages from pass (#8617)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/810537510b63883aefe48095a51e6cc552e34423"><code>8105375</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8616">fix(jottacloud): escape the folder name in the URL (#8616)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/d6721d0e51c3e0beb48193df47c35b61312bfa94"><code>d6721d0</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8615">fix(filen): store the time of an upload in milliseconds (#8615)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/dd9a2c451ef0554bfec67b70724ef068277cea55"><code>dd9a2c4</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8621">fix(duplicati-storage): do not stop a transfer after 100 seconds (#8621)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/b9a9de2ffd8f61103ab13fac33f22f6d4ec4bbf9"><code>b9a9de2</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8595">fix(restore): turn permission inheritance on again (#8595)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/90d8d397619c59c4a0b75c407f81ed60c946a657"><code>90d8d39</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8589">fix(purge): skip a version with a locked filelist (#8589)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/fb9ef22f72b35946977b10167a215c17d27dc370"><code>fb9ef22</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8588">fix(b2,box,internxt): time out a stalled upload (#8588)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/d864ba977f1ff061d551ee1dd15734e480021e51"><code>d864ba9</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8585">fix(mega): ask the server at each listing (#8585)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/c2022a51f17d389a39236e47286a204d7493bda3"><code>c2022a5</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8581">fix(sync): refuse to delete with sources that share a folder (#8581)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/0e72b02bfb1200ea19cb1b5f89119723c1f6a238"><code>0e72b02</code></a></td></tr>
-    <tr><td align="center"><img src="https://avatars.githubusercontent.com/u/8270231?s=40&amp;v=4" width="20" height="20" alt=""></td><td><a href="https://github.com/duplicati/duplicati"><code>duplicati/duplicati</code></a></td><td><a href="https://github.com/duplicati/duplicati/pull/8492">fix(diskimage): back up disks without a partition table (#8492)</a></td><td align="right"><a href="https://github.com/duplicati/duplicati/commit/2196d546d10a08dfa5b0cf52f2f83bb468ee6773"><code>2196d54</code></a></td></tr>
-  </tbody>
-</table>
-
 </details>
 
 </details>
@@ -321,5 +321,5 @@
 
 </details>
 
-[View all 300 merged PRs/MRs →](CONTRIBUTIONS.md#merged-pull-requests)
+[View all 310 merged PRs/MRs →](CONTRIBUTIONS.md#merged-pull-requests)
 <!-- OSS-PRS:END -->
